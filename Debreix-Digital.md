@@ -1,3 +1,0 @@
-### Índice
-### Resumo
-### Palavras-chave
