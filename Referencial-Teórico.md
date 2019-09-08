@@ -25,8 +25,6 @@ _Mariana Eller Caetano_
 * Poesia concreta e mídia digital: o caso Augusto de Campos   
 _Audrei Aparecida Franco de Carvalho_
 
-### Monografias
-
 ### Artigos
 * [[POESIA VISUAL E DESIGN GRÁFICO: conexões]]   
 _Amanda Tharen Marcondes Rezende_   
