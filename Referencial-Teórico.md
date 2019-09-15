@@ -1,6 +1,9 @@
 _Elenca os principais autores e teorias base para o projeto_
 
 ### Livros
+*O que é Comunicação Poética
+_Décio Pignatari_
+
 * Revista na era pós-verso : revistas experimentais e edições autônomas de poemas no Brasil dos anos 70 aos 90   
 _[[Omar Khouri|Omar Khouri]]_ - [[Manifesto]]
 
