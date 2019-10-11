@@ -14,8 +14,8 @@ DT - pin 7
 CLK - pin 3   
 
 ### LED RGB   
-R - pin 9~   
-G - pin 10~   
+R - pin 10~   
+G - pin 9~   
 B - pin 11~    
 5v
 
