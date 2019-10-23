@@ -11,4 +11,8 @@ Welcome to the DebreixDigital wiki!
 1.1.1.4 [[Décio Pignatari|Décio Pignatari]]   
 1.2. [[Gastão Debreix|Gastão Debreix]]   
 2. [[O Hardware|O Hardware]]   
+2.1 [[Marchetaria|Marchetaria]]   
+2.2 [[|]]   
+2.3 [[|]]   
+2.4 [[|]]   
 3. [[O Software|O Software]]   
