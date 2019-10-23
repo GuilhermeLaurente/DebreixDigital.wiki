@@ -16,3 +16,7 @@ Welcome to the DebreixDigital wiki!
 2.3 [[|]]   
 2.4 [[|]]   
 3. [[O Software|O Software]]   
+3.1 [[Gimp|Gimp]]   
+3.2 [[IDE Arduino|IDE Arduino]]   
+3.3 [[Processing|Processing]]   
+3.4 [[GitHub|GitHub]]   
