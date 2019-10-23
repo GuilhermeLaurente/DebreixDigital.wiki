@@ -7,6 +7,8 @@ Welcome to the DebreixDigital wiki!
 1.1.1 [[Os precursores|Os precursores]]   
 1.1.1.1 [[Os pré-percursores|Os pré-percursores]]    
 1.1.1.2 [[Augusto de Campos|Augusto de Campos]]   
+1.1.1.3 [[Haroldo de Campos|Haroldo de Campos]]   
+1.1.1.4 [[Décio Pignatari|Décio Pignatari]]   
 1.2. [[Gastão Debreix|Gastão Debreix]]   
 2. [[O Hardware|O Hardware]]   
 3. [[O Software|O Software]]   
