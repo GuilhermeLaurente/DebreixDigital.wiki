@@ -1,8 +1,3 @@
-Plano-Piloto para Poesia Concreta
-Augusto de Campos, Décio Pignatari
-e Haroldo de Campos
-Noigrandes, 4, São Paulo, 1958
-
 poesia concreta: produto de uma evolução crítica de formas dando por encerrado o ciclo histórico do verso (unidade rítmico-formal), a poesia concreta começa por tomar conhecimento do espaço gráfico como agente estrutura. espaço qualificado: estrutura espácio-temporal, em vez de desenvolvimento meramente temporístico-linear, daí a importância da idéia de ideograma, desde o seu sentido geral de sintaxe espacial ou visual, até o seu sentido específico (fenollosa/pound) de método de compor baseado na justaposição direta – analógica, não lógico-discursiva – de elementos. “il faut que notre intelligence s’habitue à comprendre synthético-ideographiquement au lieu de anlytico-discursivement” (apollinaire). eisenstein: ideograma e montagem.
 
 precursores: mallarmé (un coup de dés, 1897): o primeiro salto qualitativo: “subdivisions prismatiques de l’idée”; espaço (“blancs”) e recursos tipográficos como elementos substantivos da composição. pound (the cantos):método ideogrâmico. joyce (Ulysses e finnegans wake): palavra-ideograma; interpenetração orgânica de tempo e espaço. cummings: atomização de palavras, tipografia fisiognômica; valorização expressionista do espaço. apollinaire (calligrammes): como visão, mais do que como realização. futurismo, dadaísmo: contribuições para a vida do problema. no/brasil:/oswald de andrade (1890-1954): “em comprimidos, minutos de poesia”./joão/cabral de melo neto (n. 1920 – o engenheiro e psicologia da composição mais anti-ode): linguagem direta, economia e arquitetura funcional do verso.
@@ -18,8 +13,13 @@ ao conflito de fundo-e-forma em busca de identificação,chamamos de isomorfismo
 renunciando à disputa do “absoluto”, a poesia concreta permanece no campo magnético do relativo perene. cronomicrometragem do acaso. controle. cibernética. o poema como um mecanismo, regulando-se a próprio: “feed-back”. a comunicação mais rápida (implícito um problema de funcionalidade e de estrutura) confere ao poema um valor positivo e guia a sua própria confecção.
 poesia concreta: uma responsabilidade integral perante a linguagem. realismo total. contra uma poesia de expressão, subjetiva e hedonística. criar problemas exatos e resolvê-los em termos de linguagem sensível. uma arte geral da palavra. o poema-produto: objeto útil.
 
-augusto de campos
-décio pignatari
-haroldo de campos
+Noigrandes, 4, São Paulo, 1958   
+Augusto de Campos   
+Décio Pignatari   
+Haroldo de Campos   
 
 post-scriptum 1961: “sem forma revolucionária não há arte revolucionária” (maiacóvski).
+
+
+***
+fonte: http://tropicalia.com.br/leituras-complementares/plano-piloto-para-poesia-concreta
