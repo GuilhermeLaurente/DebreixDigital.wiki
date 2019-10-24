@@ -13,6 +13,7 @@ Welcome to the DebreixDigital wiki!
 1.1.1.6 [[José Lino Grünewald|José Lino Grünewald]]   
 1.2. [[As Revistas de Invenção|As Revistas de Invenção]]   
 1.3. [[Gastão Debreix|Gastão Debreix]]   
+1.4. [[Outros nomes|Outros nomes]]
 ### 2. [[O Hardware|O Hardware]]   
 2.1 [[Marchetaria|Marchetaria]]   
 2.2 [[Arduino UNO|Arduino UNO]]   
