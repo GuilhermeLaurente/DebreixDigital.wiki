@@ -11,7 +11,7 @@ Welcome to the DebreixDigital wiki!
 1.1.1.4 [[Décio Pignatari|Décio Pignatari]]   
 1.1.1.5 [[Ronaldo Azeredo|Ronaldo Azeredo]]   
 1.1.1.6 [[José Lino Grünewald|José Lino Grünewald]]   
-1.2. [[As Revistas de Invenção|As Revistas de Invenção]]
+1.2. [[As Revistas de Invenção|As Revistas de Invenção]]   
 1.3. [[Gastão Debreix|Gastão Debreix]]   
 ### 2. [[O Hardware|O Hardware]]   
 2.1 [[Marchetaria|Marchetaria]]   
