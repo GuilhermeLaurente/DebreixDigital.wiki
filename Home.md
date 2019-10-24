@@ -1,5 +1,4 @@
-## **Debreix Digital**   
-_Poesia visual e interatividade_
+## **Debreix Digital** _Poesia visual e interatividade_
 
 ***
 
