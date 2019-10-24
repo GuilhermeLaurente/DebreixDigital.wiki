@@ -12,3 +12,9 @@ Evolução homogênea da forma: nessa linha podem ser lidas a dinâmica e as lim
 
 Gonzalo Aguiar   
 Extraído de, Edusp, 2005
+
+
+***
+
+
+fonte: http://tropicalia.com.br/leituras-complementares/um-caso-a-poesia-concreta
