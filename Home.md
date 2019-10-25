@@ -4,7 +4,7 @@
 
 
 ### Resumo
-Imersão Artéria trata-se de uma exposição interativa acerca das poesias intersemióticas publicadas ao longo das onze edições da Revista Artéria. Sendo assim serão elencadas as obras que melhor representam as diversas fases da publicação para que , através de circuitos-sensores e microcontroladores programáveis, sejam criadas releituras digitais e interativas das mesmas. Dessa forma pretende-se analisar a influência da interatividade na ressignificação das obras assim como na imersão do público.
+O projeto Debreix Digital explora a intersecção entre as linguagens poética, visual e computacional. Através de tecnologias embarcadas e sensores digitais propõe-se o desenvolvimento de releituras interativas das obras do artista Gastão Debreix, assim como a interface física e a devida integração entre os sistemas. Dessa forma, pretende-se discutir o impacto da interatividade na ressignificação poética dos trabalhos e no engajamento do público.
 
 ### Palavras chave
 * Poesia Visual, Interatividade, Arte digital, Arduino, Processing
