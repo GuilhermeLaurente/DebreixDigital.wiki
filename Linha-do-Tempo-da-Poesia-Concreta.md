@@ -1,14 +1,14 @@
-1948
+### 1948
 No final da década de 1940, no contexto de crescimento acelerado e modernização da cidade de São Paulo, Décio Pignatari, então com 21 anos, Haroldo de Campos, 19, e Augusto de Campos, 17, se conhecem na Faculdade de Direito da Universidade de São Paulo.
 
 O I Congresso Brasileiro de Poesia é realizado por membros da chamada Geração de 45, que se opõe ao modernismo de 1922.
 Augusto, Haroldo e Pignatari participam do Clube de Poesia, liderado por poetas e críticos da Geração de 45. Os três conhecem Oswald de Andrade através de Mário da Silva Brito.
 
-1949
+## 1949
 
 Os primeiros poemas e traduções de Augusto, Haroldo e Pignatari são publicados em jornais de São Paulo e na Revista de Novíssimos.
 
-1950
+# 1950
 
 Pignatari publica O Carrossel (Clube de Poesia). Haroldo publica Auto do Possesso (Clube de Poesia). Os três poetas rompem com o Clube de Poesia.
 1951
@@ -476,4 +476,4 @@ Augusto de Campos apresenta os poemas-laser poesia é risco, rever, tygre de Bla
 Augusto de Campos e Cid Campos apresentam cidade/city/cité em versão fono-luminosa no evento 100 Anos da Avenida Paulista.
 
 ***
-fonte: 
+fonte: http://www.poesiaconcreta.com.br/tempo.php#
