@@ -4,18 +4,19 @@ No final da década de 1940, no contexto de crescimento acelerado e modernizaç�
 O I Congresso Brasileiro de Poesia é realizado por membros da chamada Geração de 45, que se opõe ao modernismo de 1922.
 Augusto, Haroldo e Pignatari participam do Clube de Poesia, liderado por poetas e críticos da Geração de 45. Os três conhecem Oswald de Andrade através de Mário da Silva Brito.
 
-## 1949
+### 1949
 
 Os primeiros poemas e traduções de Augusto, Haroldo e Pignatari são publicados em jornais de São Paulo e na Revista de Novíssimos.
 
-# 1950
+### 1950
 
 Pignatari publica O Carrossel (Clube de Poesia). Haroldo publica Auto do Possesso (Clube de Poesia). Os três poetas rompem com o Clube de Poesia.
-1951
+
+### 1951
 
 Augusto publica O Rei Menos o Reino (edição do autor).
 
-1952
+### 1952
 
 É criado o grupo Noigandres, composto de Augusto, Haroldo e Pignatari, com a publicação do primeiro número da revista-livro de mesmo nome, cuja capa é feita a partir de uma idéia caligráfica de Décio.
 
@@ -23,13 +24,13 @@ Exposição, no Museu de Arte Moderna (MAM) de São Paulo, do grupo Ruptura, for
 
 Contato de Augusto, Haroldo e Pignatari com os jovens músicos da Escola Livre de Música, criada pelo compositor alemão radicado no Brasil Hans-Joachim Koellreutter.
 
-1953
+### 1953
 
 Augusto escreve a série “poetamenos”, inspirada na klangfarbenmelodie(melodia de timbres) de Anton Webern e na técnica ideogramática de Ezra Pound.
 
 Início da correspondência do grupo com Ezra Pound. Décio Pignatari e Waldemar Cordeiro viajam juntos ao Chile, financiados pelo Partido Comunista Brasileiro, para participarem do Congresso Continental de Cultura. Passando por Buenos Aires, entram em contato com Tomás Maldonado e o grupo da revista Nueva Vision.
 
-1954
+### 1954
 
 Pignatari leciona no V Curso Internacional de Férias Pró-Arte, organizado por H.J. Koellreutter, em Teresópolis, Rio de Janeiro, e ali realiza a primeira oralização pública de poemas da série “poetamenos”.
 
@@ -37,7 +38,7 @@ O grupo Noigandres entra em contato com o compositor e regente francês Pierre B
 
 Em junho, Pignatari viaja para a Europa, dando início a um período de estudos e contatos. Enquanto circula por diversos países mantém, em correspondência, as discussões com Augusto e Haroldo sobre os rumos do trabalho poético do grupo.
 
-1955
+### 1955
 
 Publicação de Noigandres 2.
 
@@ -47,7 +48,7 @@ Apresentação de três poemas de poetamenos (lygia fingers, nossos dias com cim
 
 Pignatari encontra-se com o poeta boliviano-suíço Eugen Gomringer, então secretário de Max Bill, e com Tomás Maldonado, na Escola Superior da Forma, em Ulm, Alemanha.
 
-1956
+### 1956
 
 Em julho, Pignatari regressa da Europa.
 
@@ -57,7 +58,7 @@ Augusto inicia correspondência com e.e. cummings, propondo a tradução de algu
 
 Em dezembro, realiza-se a I Exposição Nacional de Arte Concreta, no MAM de São Paulo, reunindo poesia e artes plásticas. Participam com poemas-cartazes os integrantes do grupo Noigandres (ao qual se junta Ronaldo Azeredo), Ferreira Gullar e Wlademir Dias Pino. A publicação Noigandres 3, já com o subtítulo “poesia concreta”, é preparada para essa mostra.
 
-1957
+### 1957
 
 Início da colaboração de José Lino Grünewald com o grupo de poetas concretos.
 
@@ -69,7 +70,7 @@ A conferência de Décio Pignatari na sede da União Nacional dos Estudantes, po
 
 Ferreira Gullar, Reynaldo Jardim e Oliveira Bastos rompem com o movimento concreto. Bastos retificaria posteriormente sua posição.
 
-1958
+### 1958
 
 Publicação de Noigandres 4, trazendo a síntese teórica “Plano Piloto para Poesia Concreta”, em português e inglês, e chave léxica (em inglês) para a leitura dos poemas-cartazes impressos em serigrafia.
 
@@ -77,7 +78,7 @@ O grupo Noigandres afasta-se do “Suplemento Dominical” do Jornal do Brasil, 
 
 O poeta carioca José Lino Grünewald, próximo ao grupo Noigandres, publica seu livro de estréia, Um e Dois,incluindo poemas concretos.
 
-1959
+### 1959
 
 Eugen Gomringer publica poemas de poetas concretos brasileiros na revista Spirale,números 6/7, em Berna, Suíça.
 
@@ -87,7 +88,7 @@ O “Plano Piloto para Poesia Concreta” e poemas do grupo Noigandres são trad
 
 A poesia concreta é incluída na série A Literatura no Brasil (volume 3, tomo 1), organizada por Afrânio Coutinho.
 
-1960
+### 1960
 
 Forma-se a equipe Invenção, composta do grupo Noigandres, José Lino Grünewald, Pedro Xisto, Cassiano Ricardo, Edgard Braga e Mário Chamie. A equipe mantém uma página no jornal Correio Paulistano (de janeiro de 1960 a fevereiro de 1961), com projeto gráfico de Alexandre Wollner, e também o programa Invenção no Ar, na Rádio Excelsior, sob a direção de Damiano Cozzela e Júlio Medaglia.
 
@@ -97,7 +98,7 @@ Exposição de poesia concreta brasileira no Museu Nacional de Arte Moderna de T
 
 Gomringer inicia a edição dos cadernos Konkrete Poesie,em Fraenfeld, Suíça, e publica como separata da revista Spirale uma antologia com poetas de vários países, entre os quais Haroldo e Augusto de Campos, Décio Pignatari, José Lino Grünewald, Ferreira Gullar e Wlademir Dias Pino.
 
-1961
+### 1961
 
 No 11º Congresso Brasileiro de Crítica e História Literária, realizado na Faculdade de Filosofia de Assis, Pignatari apresenta a tese Situação Atual da Poesia no Brasil, na qual discute a questão da poesia participante no âmbito da vanguarda.
 
@@ -107,7 +108,7 @@ L.C. Vinholes publica uma antologia de poesia concreta brasileira na revista Des
 
 Rogério Duprat musica o poema “organismo”, de Pignatari, e a peça é apresentada no Festival de Música Contemporânea pela Orquestra de Câmara de São Paulo, com regência de Olivier Toni (TV Excelsior).
 
-1962
+### 1962
 
 Publicação dos dois primeiros números da revista Invenção, dirigida por Décio Pignatari. O segundo número traz poemas do chamado salto participante da poesia concreta, incluindo “stèles pour vivre 3 – estela cubana”,de Pignatari, “cubagramma”e “greve”, de Augusto, quatro fragmentos da série servidão de passagem,de Haroldo, “portões abrem”, de Ronaldo Azeredo, e “durassolado”, “apertar o cinto” e “bailes banquetes bacanais”, de José Lino Grünewald.
 
@@ -121,7 +122,8 @@ Publicação de Panaroma do Finnegans Wake, com a tradução de fragmentos do li
 
 Publicação de Antologia Noigandres 5, incluindo poemas dos números anteriores da revista-livro e inéditos de Augusto e Haroldo de Campos, Décio Pignatari, Ronaldo Azeredo e José Lino Grünewald.
 
-1963
+### 1963
+
 Júlio Medaglia organiza a exposição Konkrete Dichtung aus Brasilien, na Universidade de Freiburg, Alemanha, com apresentação de Max Bense.
 
 A revista Les Lettres, Poesie Nouvelle, 8ª série, número 31, organizada por Pierre Garnier, publica uma versão do “Plano Piloto para Poesia Concreta”, de Augusto e Haroldo de Campos e Décio Pignatari.
@@ -156,7 +158,7 @@ Don Sylvester Houedard publica, com Ian Hamilton Finlay, “Concrete Poetry”, 
 
 Joseph Hirshal faz conferências sobre a estética bensiana e a poesia concreta, intituladas Poesii Pritozené a Umelé (Sobre Poesia Natural e Artificial), no Klub Mánes, em Praga, República Checa (então Tchecoslováquia), distribuindo textos e exemplos mimeografados.
 
-1964
+### 1964
 
 Haroldo de Campos vai à Europa para conferências e debates no Studium Generale, a convite de Max Bense, da cadeira de Filosofia e Teoria do Conhecimento da Technische Hochschule, em Stuttgart. Alemanha. Visita a Escola Superior da Forma, de Ulm e o Estúdio de Música Eletrônica, em Colônia. Com Julio Medaglia, entrevista Pierre Boulez. Na Suíça, visita Eugen Gomringer, Karl Gerstner, Kutter, Carlo Belloli e Mary Vieira. Na Itália, visita os poetas Mario Diacono, Emilio Villa, Nanni Balestrini, Alfredo Giuliani, e os críticos Umberto Eco, Nello Ponente, A. M. Ripelino, Nicolai Tomashévski, os pintores Perilli e Santoro. Faz entrevista com Ungaretti, Pierre e IIse Garnier, Henri Chopin, Suzanne Bernard, poetas do grupo Nouvelles Tendences e artistas visuais. Faz uma série de conferências sobre poesia concreta em conjunto com Júlio Medaglia, que fala sobre música brasileira.
 
@@ -207,7 +209,7 @@ lan Hamilton Finlay edita o poema trilíngüe: Cidade, Cité, City (de 1963), de
 
 O programa Móbile, da TV-4, em São Paulo, dirigido por Fernando Faro, apresenta durante o ano textos do Grupo Noigandres e composições musicadas de seus poemas.
 
-1965
+### 1965
 
 Décio Pignatari torna-se professor de Teoria da Informação na Escola Superior de Desenho Industrial do Rio de Janeiro,
 
@@ -247,7 +249,7 @@ Haroldo de Campos organiza e apresenta uma seleção de poemas de Oswald de Andr
 
 O Beloit Poetry Journal publica número especial sobre poesia concreta, intitulado "Concrete poetry", com participação de Augusto de Campos, Haroldo de Campos, Décio Pignatari e Pedro Xisto.
 
-1967
+### 1967
 
 Augusto e Haroldo de Campos, com colaboração de Boris Schnaiderman, publicam Poemas, volume de traduções de Vladimir Maiakowski, pela editora Tempo Brasileiro. Augusto de Campos é o autor da capa da edição.
 
@@ -267,7 +269,7 @@ Eugene Wildman organiza “Anthology of Concretism” para a Chicago Review, n.1
 
 Haroldo de Campos lança Metalinguagem: ensaios de teoria e crítica literária, pela editora Vozes.
 
-1968
+### 1968
 
 Augusto de Camposlança o livro Balanço da Bossa (com a colaboração de Brasil Rocha Brito, Júlio Medaglia e Gilberto Mendes), publicado pela editora Perspectiva, em São Paulo, no qual analisa o desenvolvimento da música brasileira do período, a partir de João Gilberto, com destaque para o movimento tropicalista.
 
@@ -285,19 +287,19 @@ Augusto e Haroldo de Campos e Boris Schnaiderman traduzem uma coletânea de poes
 
 Augusto e Haroldo de Campos lançam Traduzir e trovar, pela editora Papyrus.
 
-1969
+### 1969
 
 Umberto Eco, Roland Barthes, Roman Jakobson e Décio Pignatari participam da fundação da Associação Internacional de Semiótica, em Paris, França.
 
 Haroldo de Campos publica o livro de ensaios A arte no horizonte do provável, pela editora Perspectiva.
 
-1970
+### 1970
 
 Augusto e Haroldo de Campos, juntamente com Pedro Xisto, publicam Guimarães Rosa em Três dimensões, com apoio da Comissão Estadual de Literatura da Secretaria de Cultura do Estado de São Paulo.
 
 Augusto de Campos e José Paulo Paes publicam a tradução de Pound, ABC da literatura, pela editora Cultrix.
 
-1971
+### 1971
 
 Edições Invenção lança Algo, de Edgar Braga.
 
@@ -311,11 +313,11 @@ Mary Ellen Solt lança a segunda edição de Concrete Poetry: a world view, pela
 
 Haroldo de Campos faz a introdução crítica aos volumes 2 e 7 das Obras Completas de Oswald de Andrade, publicadas pela editora Civilização Brasileira.
 
-1972
+### 1972
 
 Ronaldo Azeredo publica por edições Invenção o poema-livro É dificílimo predizer o destino disso..., patrocinada por Alfredo Volpi.
 
-1973
+### 1973
 
 Décio Pignatari publica a 2ª edição de Contracomunicação, pela Editora Perspectiva, em São Paulo.
 
@@ -329,7 +331,7 @@ Ronaldo Azeredo publica o poema-livro Paisagem, por edições Invenção, patroc
 
 Haroldo de Campos publica sua tese Morfologia do Macunaíma na coleção Estudos, da editora Perspectiva.
 
-1974
+### 1974
 
 Torquato Neto e Waly Salomão lançam a única edição de Navilouca - Almanaque dos Aqualoucos, com a participação de Décio Pignatari, Augusto e Haroldo de Campos.
 
@@ -355,7 +357,7 @@ Explorando a mídia postal, Augusto de Campos lança a série de postais Quasar.
 
 Sai a Revista Codigo 1, editada por Erthos Albino de Souza, que passa a ser um colaborador constante dos poetas concretos, em Salvador, Bahia.
 
-1976
+### 1976
 
 Julio Plaza e Regis Bonvicino editam a revista Qorpo Estranho, Criação Intersemiótica . No n° 2, Augusto de Campos publica o artigo "América Latina: contra-boom de poesia". Sai também neste mesmo ano o nº3.
 
@@ -371,7 +373,7 @@ Haroldo de Campos publica A operação do texto, pela editora Perspectiva.
 
 Edição de Xadrez de Estrelas: percurso textual 1949-1974, primeira grande antologia de poemas de Haroldo de Campos.
 
-1977
+### 1977
 
 Décio Pignatari lança sua antologia de poemas Poesia pois é poesia pela Livraria Duas Cidades, em São Paulo.
 
@@ -389,7 +391,7 @@ Entre 1977 e 1979, a Livraria Duas Cidades publica três números da Revista Atr
 
 Como resultado do interesse dos poetas concretos pela técnica poesia ideogramática, Haroldo de Campos organiza o volume Ideograma: lógica, poesia, linguagem para a editora Cultrix.
 
-1978
+### 1978
 
 Revista Codigo 3, editada por Erthos Albino de Souza, em Salvador, Bahia.
 
@@ -401,7 +403,7 @@ Augusto de Campos lança Poesia Antipoesia Antropofagia, pela editora Cortez e M
 
 O centro de estudos brasileiros de Lima, Peru, lança um volume sobre o concretismo, no caderno Poemas Semióticos, com a participação de Augusto e Haroldo de Campos, Décio Pignatari e Luís Ângelo Pinto.
 
-1979
+### 1979
 
 Sai a 1ª edição da antologia de poemas de Augusto de Campos, Viva vaia, pela Livraria Duas Cidades, em São Paulo. A capa é desenhada pelo poeta.
 
@@ -411,17 +413,17 @@ Haroldo de Campos publica Signantia: quase coelum, pela editora Perspectiva.
 
 Augusto de Campos e Caetano Veloso lançam o LP Pulsar, pela Philips Stereo, com “Dias, Dias, Dias” (de Augusto e Caetano) e “Volta”, uma recriação de Lupicínio Rodrigues.
 
-1980
+### 1980
 
 Décio Pignatari cria poemas para o Calendário Philips.
 
-1981
+### 1981
 
 Haroldo de Campos publica Deus e o Diabo no Fausto de Goethe, um ensaio sobre o poeta romântico alemão.
 
 John Webster holografa, a partir de um protótipo de Wagner Garcia, o poema  rever, de Augusto de Campos, em Londres.
 
-1982
+### 1982
 
 Richard Kostelanetz organiza uma coletânea de textos das vanguardas literárias, The Avant-garde tradition in literature, para a Prometheus Books, de Buffalo, Nova York, na qual inclui o “Plano-piloto para poesia concreta” e “Ponto, periferia, poesia concreta”, de Augusto de Campos.
 
@@ -429,16 +431,17 @@ Augusto de Campos e Julio Plaza fazem experimentações em videotexto a partir d
 
 O poema quasar, de Augusto de Campos, é apresentado no painel luminoso do Anhangabaú, no Projeto Arte Acesa, organizado por Julio Plaza.
 
-1983
+### 1983
 
 Dando continuidade à sua exploração da mídia postal, Augusto de Campos lança o postal Intradução, fazendo a transcriação do “Make it new” de Ezra Pound e Confúcio.
 
 O especial Augusto de Campos, do programa de televisão Fábrica do Som, apresenta seus poemas em várias “mídias”.
 
-1984
+### 1984
 
 Pulsar, de Augusto de Campos, “o primeiro videoclip de alta poética”, realizado em computador de alta resolução, “Sistema Intergraph” (baseado nos computadores VAX e PDP–11 da Digital Equipment Corporation), é apresentado na mostra Level 5, no MASP,  organizada por José Wagner Garcia e Mário Ramiro. O videoclip é animado pela equipe do Olhar Eletrônico, com a colaboração dos organizadores e de Augusto, sendo posteriormente apresentado em programas televisivos como “Crig Ra”.
-1985
+
+### 1985
 
 Haroldo de Campos publica, com Octávio Paz, Transblanco: em torno a Blanco de Octavio Paz, pela editora Guanabara, do Rio de Janeiro.
 
@@ -451,23 +454,24 @@ Walter Silveira faz AC/JC (Augusto de Campos/John Cage), vídeo experimental que
 Os videotextos luxo e pluvial, em realização de Julio Plaza, a partir de projetos de Augusto de Campos são apresentados na Exposição Arte e Tecnologia, no MAC-USP.
 
 Julio Plaza, Augusto de Campos e Moysés Baumstein faze o holograma Cormentemudaluz.
-1986
+
+### 1986
 
 Augusto de Campos, Julio Plaza e Moysés Baumstein apresentam o holograma Risco (projeto de Augusto, com arte-final de Julio Plaza e Omar Guedes, realização holográfica de Moysés Baumstein), na Exposição TRILUZ, na Galeria Diferença, em Lisboa, de 19 a 21 de fevereiro e no MIS, em São Paulo, em 2 de dezembro.
 
 Augusto de Campos participa com o poema Código do evento “Sky Art Conference”, organizado por Wagner Garcia, que consistia em mensagens artísticas via satélite entre São Paulo e os EUA (MAC-USP e CAVS-MIT), utilizando o sistema “slow scan”.
 
-1987
+### 1987
 
 Os hologramas rever, poema bomba (realização holográfica de Moysés Baumstein) e cormentemudaluz, de poemas de Augusto de Campos, são apresentados na exposição Idehologia, realizada no MAC de S.Paulo.
 
 José Wagner Garcia cria o objeto–neon de rever , com a assistência de Augusto de Campos.
 
-1989
+### 1989
 
 Augusto de Campos projeta e Moysés Baumstein realiza holograma impresso nãomevendo para a capa do livro À Margem da Margem.
 
-1991
+### 1991
 
 Augusto de Campos apresenta poemas-objeto em acrílico desaparecend, Ly  e quem você vê ; em serigrafia, poemas-cartazes pulsar e pós-tudo.
 
