@@ -26,6 +26,7 @@ Imersão Artéria trata-se de uma exposição interativa acerca das poesias inte
 1.1.1.1.1. [[Ezra Pound|Ezra Pound]]   
 1.1.1.1.2. [[Stéphane Mallarmé|Stéphane Mallarmé]]   
 1.1.1.1.3. [[James Joyce|James Joyce]]   
+1.1.1.1.3. [[Oswald de Andrade|Oswald de Andrade]]   
 1.1.1.2. [[Augusto de Campos|Augusto de Campos]]   
 1.1.1.3. [[Haroldo de Campos|Haroldo de Campos]]   
 1.1.1.4. [[Décio Pignatari|Décio Pignatari]]   
