@@ -3,3 +3,7 @@ O projeto Debreix Digital localiza-se na intersecção entre arte, literatura e 
 
 
 Além de 
+
+
+`Mas luminosos ou film-letras, quem os tivera!`   
+Décio Pignatari
