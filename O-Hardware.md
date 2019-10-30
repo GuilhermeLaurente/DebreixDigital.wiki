@@ -1,10 +1,14 @@
 > "Software é o que você xinga, Hardware é o que você chuta"
 
-Entende-se por hardware o conjunto de componentes e aparatos eletrônicos que compõe um computador, o próprio computador, além dos equipamentos que auxiliam seu funcionamento. Ou seja, são todas partes físicas de um computador.
+O termo hardware refere-se a toda e qualquer ferramenta, máquina ou utensílio físicos que desempenha uma função, desde parafusos e engrenagens até um chip ou processadores de alta tecnologia.
+
+Na área de Tecnologia da Informação entende-se por hardware o conjunto de componentes e aparatos eletrônicos que compõe dispositivos como computadores, celulares, tablets, entre outros, além dos próprios dispositivos e dos equipamentos que auxiliam seu funcionamento. Ou seja, são todas partes físicas de um sistema eletrônico.
 
 Os Hardwares podem ser classificados de acordo com aplicação (interno e externo) e função (entrada, saída,processamento e armazenamento) como visto a seguir:
 
 ### Interno
+
+São todos componentes cujo o usuário não tem contado direto, que não são visíveis e integram o interior dos dispositivos, sendo acessados apenas para troca, update e manutenção das peças. Pode-se citar como exemplo a placa-mãe, processadores, memórias, placas de vídeo, HD, unidades de leitura óticas (CD/DVD/Blue-ray), coolers, cabos internos, fonte, entre outros. 
 
 ### Externo
 
