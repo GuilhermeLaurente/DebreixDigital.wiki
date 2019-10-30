@@ -1,0 +1,1 @@
+Os sinais digitais devem ser interpretados pelo microcontrolador porém, devido a limitações físicas dos componentes, pode ocorrer ruídos que atrapalham o processamento das informações de entrada (INPUT). Visando minimizar ou até mesmo eliminar estes ruídos foi desenvolvido um circuito para filtrar os sinais priorizando as entradas desencadeadas pelo usuário.
