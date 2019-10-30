@@ -22,9 +22,12 @@ Hardware externo são os componentes visíveis dos dispositivos, são efetivamen
 
 ### Hardware de Armazenamento
 
-Além
+Além destas classificações pode se dividir os hardwares a partir das licenças de uso e distribuição
 
 ***
 
-fontes:
+fontes:   
 https://blog.bbbaterias.com.br/tipos-de-hardware/   
+https://tecnoblog.net/311761/o-que-e-hardware/   
+https://pt.wikipedia.org/wiki/Hardware   
+https://pt.wikipedia.org/wiki/Hardware_livre
