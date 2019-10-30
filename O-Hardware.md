@@ -14,15 +14,23 @@ São todos componentes cujo o usuário não tem contado direto, que não são vi
 
 Hardware externo são os componentes visíveis dos dispositivos, são efetivamente acessados pelo usuário e interagem com os hardwares internos, com o software e com o próprio usuário. São responsáveis por fazer a interface humano-máquina-humano. Entre eles inclui-se mouse, teclado, microfone, alto-falantes, fones de ouvido, câmera de vídeo, impressora, monitor, projetor,  scanner, unidades de armazenamento externas, etc...
 
-### Hardware de Entrada
+### Hardware de Entrada (INPUT)
 
-### Hardware de Saída
+São componentes externos que recebem informações dos usuários e/ou do meio para que outros componentes possam interpreta-las. Por exemplo teclado, mouse, carregador de bateria, microfone, touch screen, sensores diversos e etc...
+
+### Hardware de Saída (OUTPUT)
+
+Ao contrário dos hardwares de entrada, os hardwares de saída enviam informações para os usuários e/ou para o meio, como monitor, impressora, fones de ouvido, leds, buzzers, motores, atuadores entre outros.
 
 ### Hardware de Processamento
+
+
 
 ### Hardware de Armazenamento
 
 Além destas classificações pode se dividir os hardwares a partir das licenças de uso e distribuição
+
+### Hardware Livre
 
 ***
 
