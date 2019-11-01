@@ -18,4 +18,6 @@ Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira c
 
 ### Montagem
 
+
+
 ![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_3.gif)
