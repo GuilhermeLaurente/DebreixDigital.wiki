@@ -10,7 +10,9 @@ Este processo é divido em 2 etapas que se repetem. Na primeira bricolagem são 
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_4.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_2.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_3.jpeg" alt="drawing" width="200"/>
 
-Após a secagem da cola estar concluída retira-se a pressão do bloco para que então passe pela plaina desempenadeira e pela plaina de desengrosso para ajustar possíveis falhas gerados pela colagem sob pressão. 
+Após a secagem da cola estar concluída retira-se a pressão do bloco para que então passe pela plaina desempenadeira e pela plaina de desengrosso para ajustar possíveis falhas ocasionadas pela colagem sob pressão. Feito isso o bloco é cortado transversalmente com a serra circular em fatias de aproximadamente 20 mm. Estas fatias são dispostas lado a lado para formar a camada central da segunda bricolagem.
+
+Sendo assim as tábuas e lâminas de madeira restantes da primeira colagem são 
 
 ![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_2.gif)
 
