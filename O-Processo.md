@@ -18,6 +18,8 @@ Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira c
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduíche_1.jpeg" alt="drawing" width="400"/>
 
+
+
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduiche_2.jpeg" alt="drawing" width="400"/>
 
 ### Montagem
