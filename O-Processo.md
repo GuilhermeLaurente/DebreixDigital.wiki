@@ -10,7 +10,11 @@ O termo bricolagem pode referir-se tanto a atividades manuais e reparos realizad
 
 Este processo é divido em 2 etapas que se repetem. Na primeira bricolagem são empilhadas algumas das tábuas e lâminas alternando entre entre elas, explorando as diferenças de espessura e de cores. É importante que a primeira e a última camada da pilha, conhecida popularmente como sanduíche, sejam de tábuas a fim de reforçar a estrutura do bloco e evitar problemas no processo de corte do mesmo. Dessa forma é aplicado cola de madeira entre cada uma das camadas para então serem prensadas utilizando sargentos de marceneiro, grampos de pressão, prensas manuais ou mecânicas.
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_4.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_2.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_3.jpeg" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_4.jpeg" alt="drawing" width="200"/>
+
+
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_2.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_3.jpeg" alt="drawing" width="200"/>
 
 Após a secagem da cola estar concluída retira-se a pressão do bloco para que então passe pela plaina desempenadeira e pela plaina de desengrosso para ajustar possíveis falhas ocasionadas pela colagem sob pressão. Feito isso o bloco é cortado transversalmente com a serra circular em fatias de aproximadamente 20 mm. Estas fatias são dispostas horizontalmente lado a lado para formar a camada central da segunda bricolagem.
 
