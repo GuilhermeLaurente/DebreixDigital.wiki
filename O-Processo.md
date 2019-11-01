@@ -16,7 +16,9 @@ Após a secagem da cola estar concluída retira-se a pressão do bloco para que 
 
 Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira colagem são novamente empilhadas contrastando a espessura e cor das camadas próximas assim como na primeira etapa, mantendo a camada formada pelas fatias do bloco anterior entre outras camadas. Por fim aplica-se cola entre as camadas e pressão, após a secagem ajusta-se outra vez as faces do bloco.
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduíche_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduiche_2.jpeg" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduíche_1.jpeg" alt="drawing" width="400"/>
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduiche_2.jpeg" alt="drawing" width="400"/>
 
 ### Montagem
 
