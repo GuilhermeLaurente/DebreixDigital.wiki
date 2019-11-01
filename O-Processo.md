@@ -10,9 +10,9 @@ Este processo é divido em 2 etapas que se repetem. Na primeira bricolagem são 
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_4.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_2.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_3.jpeg" alt="drawing" width="200"/>
 
-Após a secagem da cola estar concluída retira-se a pressão do bloco para que então passe pela plaina desempenadeira e pela plaina de desengrosso para ajustar possíveis falhas ocasionadas pela colagem sob pressão. Feito isso o bloco é cortado transversalmente com a serra circular em fatias de aproximadamente 20 mm. Estas fatias são dispostas lado a lado para formar a camada central da segunda bricolagem.
+Após a secagem da cola estar concluída retira-se a pressão do bloco para que então passe pela plaina desempenadeira e pela plaina de desengrosso para ajustar possíveis falhas ocasionadas pela colagem sob pressão. Feito isso o bloco é cortado transversalmente com a serra circular em fatias de aproximadamente 20 mm. Estas fatias são dispostas horizontalmente lado a lado para formar a camada central da segunda bricolagem.
 
-Sendo assim as tábuas e lâminas de madeira restantes da primeira colagem são 
+Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira colagem são novamente empilhadas contrastando a espessura e cor das camadas próximas assim como na primeira etapa, mantendo a camada formada pelas fatias do bloco anterior entre outras camadas. Por fim aplica-se cola entre as camadas e pressão, após a secagem ajusta-se outra vez as faces do bloco.
 
 ![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_2.gif)
 
