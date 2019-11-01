@@ -28,8 +28,17 @@ Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira c
 
 ### Montagem
 
-
-
 ![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_3.gif)
+
+Após o bloco ou sanduíche ser colado e faceado, ou seja, com todas face paralelas inicia-se o processo de montagem da caixinha. Para isso é feito um corte longitudinal com a serra circular e retira-se uma tábua de aproximadamente 20 mm do bloco que contém todas as madeiras coladas na etapa anterior. Essa tábua é passada pela plaina desengrossadeira para ser afinada até 12 mm com objetivo de tirar as marcas deixadas pela serra. Ela é então divida para formar as faces da caixinha, no caso deste projeto 4 partes: 2 laterais de  mm e outras 2 laterais de  mm por  mm de altura (largura máxima da tábua). Além da tampa de  mm de largura por  mm retirado de outro bloco.
+
+Feito isso, as extremidades das faces laterais são cortadas a 45 graus para que sejam coladas e formem os cantos da caixinha. São colocados elásticos ao redor das partes coladas para que fiquem fixas durante a secagem da cola, além de aplicar pressão umas contra as outras, o que garante que as laterais mantenham-se no esquadro. 
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem2.jpeg" alt="drawing" width="400"/>
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem5.jpeg" alt="drawing" width="400"/>
+
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem4.jpeg" alt="drawing" width="200"/>
 
 ### Acabamento
