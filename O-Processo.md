@@ -4,6 +4,8 @@ O processo se inicia com a escolha das madeiras a serem usadas levando em conta 
     
 ### Bricolagem
 
+![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_2.gif)
+
 O termo bricolagem pode referir-se tanto a atividades manuais e reparos realizadas pelo próprio usuário sem ajuda de profissionais quanto a montagem ou combinação de elementos diversos. Neste caso, o processo de bricolagem diz respeito as sucessivas colagens das diversas madeiras preparadas anteriormente. 
 
 Este processo é divido em 2 etapas que se repetem. Na primeira bricolagem são empilhadas algumas das tábuas e lâminas alternando entre entre elas, explorando as diferenças de espessura e de cores. É importante que a primeira e a última camada da pilha, conhecida popularmente como sanduíche, sejam de tábuas a fim de reforçar a estrutura do bloco e evitar problemas no processo de corte do mesmo. Dessa forma é aplicado cola de madeira entre cada uma das camadas para então serem prensadas utilizando sargentos de marceneiro, grampos de pressão, prensas manuais ou mecânicas.
@@ -14,7 +16,7 @@ Após a secagem da cola estar concluída retira-se a pressão do bloco para que 
 
 Sendo assim as tábuas e lâminas de madeira que não foram usadas da primeira colagem são novamente empilhadas contrastando a espessura e cor das camadas próximas assim como na primeira etapa, mantendo a camada formada pelas fatias do bloco anterior entre outras camadas. Por fim aplica-se cola entre as camadas e pressão, após a secagem ajusta-se outra vez as faces do bloco.
 
-![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/machetaria_2.gif)
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduíche_1.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_sanduiche_2.jpeg" alt="drawing" width="200"/>
 
 ### Montagem
 
