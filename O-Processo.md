@@ -51,4 +51,7 @@ Com a 5 faces coladas a tampa é ajustada a medida da caixa na lixadeira, na seq
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/verniz_1.jpg" alt="drawing" width="400"/>
 
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/verniz_2.jpg" alt="drawing" width="400"/>
+
+
 ### Fundo
