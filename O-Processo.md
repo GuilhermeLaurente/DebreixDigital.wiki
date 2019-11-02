@@ -47,7 +47,7 @@ Com os encaixes colados pode então colar a tampa da caixinha. A tampa é centra
 
 ### Acabamento
 
-Com a 5 faces coladas a tampa é ajustada a medida da caixa na lixadeira, na sequência todas as faces são lixadas para que fiquem lisas assim como os cantos também são lixados até que fiquem arredondados. Na sequência é aplicada uma camada de verniz utilizando uma pistola de pintura e um compressor, quando seco repete-se o processo mais duas vezes.
+Com a 5 faces coladas a tampa é ajustada a medida da caixa com auxílio de uma lixadeira, na sequência todas as faces são lixadas para que fiquem lisas assim como os cantos também são lixados até que fiquem arredondados. Na sequência é aplicada uma camada de verniz utilizando uma pistola de pintura e um compressor, quando seco repete-se o processo mais duas vezes.
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/verniz_1.jpg" alt="drawing" width="400"/>
 
