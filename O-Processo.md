@@ -46,4 +46,7 @@ Com os encaixes colados pode então colar a tampa da caixinha. A tampa é centra
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem_6.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem_7.jpeg" alt="drawing" width="200"/>
 
 ### Acabamento
+
+Com a 5 faces coladas a tampa é ajustada a medida da caixa na lixadeira, na sequência todas as faces são lixadas para que fiquem lisas assim como os cantos também são lixados até que fiquem arredondados.
+
 ### Fundo
