@@ -46,3 +46,4 @@ Com os encaixes colados pode então colar a tampa da caixinha. A tampa é centra
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem_6.jpeg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/montagem_7.jpeg" alt="drawing" width="200"/>
 
 ### Acabamento
+### Fundo
