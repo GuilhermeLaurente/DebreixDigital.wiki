@@ -56,12 +56,14 @@ Com a 5 faces coladas a tampa é ajustada a medida da caixa com auxílio de uma 
 
 ### Fundo
 
-O fundo da caixa tem tanto função de fecha-la quanto de posicionar e acomodar os componentes do circuito elétrico e o microcontrolador. Para tanto o fundo tem as medidas internas da caixa além de um "berço" desenvolvido a partir das dimensões de um Raspiberry Pi 3B+ , que mais tarde fora adaptado para receber um Arduino UNO.
+O fundo da caixa tem tanto função de fecha-la quanto de posicionar e acomodar os componentes do circuito elétrico e o microcontrolador. Para tanto o fundo tem as medidas internas da caixa além de um "berço" desenvolvido a partir das dimensões de um Raspiberry Pi 3B+ , que mais tarde fora adaptado para receber um Arduino UNO. Os quatro cantos foram furados para serem parafusados na caixa junto aos pézinhos de borracha.
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/fundo2.jpg" alt="drawing" width="400"/>
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/fundo.jpg" alt="drawing" width="400"/>
 
 ### Knob
+
+As botoeiras, também conhecido como knobs, foram torneados em peroba rosa em forma de cone e posteriormente furados para serem acoplados nos encoders rotativos.
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/torno.jpg" alt="drawing" width="400"/>
