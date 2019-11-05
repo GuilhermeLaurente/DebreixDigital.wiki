@@ -55,3 +55,7 @@ Com a 5 faces coladas a tampa é ajustada a medida da caixa com auxílio de uma 
 
 
 ### Fundo
+
+### Knob
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/torno.jpg" alt="drawing" width="400"/>
