@@ -56,7 +56,7 @@ Com a 5 faces coladas a tampa é ajustada a medida da caixa com auxílio de uma 
 
 ### Fundo
 
-O fundo da caixa tem tanto função de fecha-la quanto de posicionar e acomodar os componentes do circuito elétrico e o microcontrolador. 
+O fundo da caixa tem tanto função de fecha-la quanto de posicionar e acomodar os componentes do circuito elétrico e o microcontrolador. Para tanto o fundo tem as medidas internas da caixa além de um "berço" desenvolvido a partir das dimensões de um Raspiberry Pi 3B+ , que mais tarde fora adaptado para receber um Arduino UNO.
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/fundo2.jpg" alt="drawing" width="400"/>
 
