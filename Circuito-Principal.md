@@ -21,9 +21,10 @@ Componentes:
 
 ### Arduino UNO
 
+```
 Componentes:   
 - Arduino UNO   
-- Protoboard   
-- 2x Potenciometro rotativo de 10k ohm 
+- Mini Protoboard   
+- 2x Encoder rotativo
 - Jumpers
 ```  
