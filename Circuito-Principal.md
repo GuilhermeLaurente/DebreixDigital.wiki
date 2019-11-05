@@ -19,7 +19,7 @@ Componentes:
 - Jumpers
 ```  
 
-### Arduino UNO
+### Circuito Final
 
 ```
 Componentes:   
