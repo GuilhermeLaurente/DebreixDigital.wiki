@@ -16,4 +16,4 @@ _6:59s_
 
 _link: https://www.youtube.com/watch?v=kXJpNllmck8_
 
-[![](https://www.youtube.com/watch?v=kXJpNllmck8_)](https://www.youtube.com/watch?v=kXJpNllmck8_)
+[![ ](https://www.youtube.com/watch?v=kXJpNllmck8_)](https://www.youtube.com/watch?v=kXJpNllmck8_)
