@@ -21,7 +21,7 @@
 2.1.1. [[Design de Superfícies|Design de Superfícies]]   
 2.1.3. [[A Técnica|A Técnica]]   
 2.1.3. [[O Processo|O Processo]]   
-2.2. [[Circuito Pricipal|Circuito Pricipal]]   
+2.2. [[Circuito Principal|Circuito Principal]]   
 2.3. [[Rotary Encoder|Rotary Encoder]]   
 2.4. [[Circuito Filtro|Circuito Filtro]]   
 ### 3. [[O Software|O Software]]   
