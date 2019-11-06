@@ -4,6 +4,9 @@ O primeiro protótipo desenvolvido para o projeto usa como vetor de interação 
 
 Apesar da leitura analógica ter uma resposta instantânea,
 
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/prototipo_inicial.jpg" alt="drawing" width="200"/><img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/bricolagem_4.jpeg" alt="drawing" width="400"/>
+
+
 ```
 Componentes:   
 - Arduino UNO   
