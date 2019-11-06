@@ -2,8 +2,6 @@
 
 O primeiro protótipo desenvolvido para o projeto usa como vetor de interação dois potenciômetros, também conhecidos como resistor variável, ou seja, trata-se de um botão rotativo que altera sua resistência interna de 0 a 10000 ohms aproximadamente. Essa alteração gera sinais analógicos que variam de 0 a 1023 unidades e são interpretados pelo Arduino UNO que envia estas informações para o computador via comunicação serial. 
 
-Apesar da leitura analógica ter uma resposta instantânea,
-
 ```
 Componentes:   
 - Arduino UNO   
@@ -14,6 +12,7 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/prototipo_inicial.jpg" alt="drawing" width="800"/>
 
+Se por um lado a leitura analógica tem uma resposta instantânea devido a alteração física da resistência do componente, por outro lado isto gera instabilidade no sinal recebido pelo Arduino. Mesmo mapeadas, ou seja, com seus intervalos ajustados ao código, as variáveis relacionadas aos potenciômetros continuavam oscilando gerando tremores nas imagens projetadas na tela.
 
 ( ver [[Código Arduino UNO - Leitura Analógica|Código Arduino UNO - Leitura Analógica]] )
 
