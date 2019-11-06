@@ -4,8 +4,6 @@ O primeiro protótipo desenvolvido para o projeto usa como vetor de interação 
 
 Apesar da leitura analógica ter uma resposta instantânea,
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/prototipo_inicial.jpg" alt="drawing" width="800"/>
-
 ```
 Componentes:   
 - Arduino UNO   
@@ -13,6 +11,10 @@ Componentes:
 - 2x Potenciômetro rotativo de 10k ohm 
 - Jumpers
 ```   
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/prototipo_inicial.jpg" alt="drawing" width="800"/>
+
+
 ( ver [[Código Arduino UNO - Leitura Analógica|Código Arduino UNO - Leitura Analógica]] )
 
 ### Raspberry Pi
