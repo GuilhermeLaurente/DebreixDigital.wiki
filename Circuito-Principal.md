@@ -29,6 +29,8 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp.png" alt="drawing" width="800"/>
 
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp_foto.jpg" alt="drawing" width="800"/>
+
 ### Circuito Final
 
 ```
