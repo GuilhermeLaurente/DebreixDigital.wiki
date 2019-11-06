@@ -12,11 +12,13 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/prototipo_inicial.jpg" alt="drawing" width="800"/>
 
-Se por um lado a leitura analógica tem uma resposta instantânea devido a alteração física da resistência do componente, por outro lado isto gera instabilidade no sinal recebido pelo Arduino. Mesmo mapeadas, ou seja, com seus intervalos ajustados ao código, as variáveis relacionadas aos potenciômetros continuavam oscilando gerando tremores nas imagens projetadas na tela.
+Se por um lado a leitura analógica tem uma resposta instantânea devido a alteração física da resistência do componente, por outro lado isto gera instabilidade no sinal recebido pelo Arduino. Mesmo mapeadas, ou seja, com seus intervalos ajustados ao código, as variáveis relacionadas aos potenciômetros continuam oscilando resultando em tremores nas imagens.
 
 ( ver [[Código Arduino UNO - Leitura Analógica|Código Arduino UNO - Leitura Analógica]] )
 
 ### Raspberry Pi
+
+Afim de solucionar os problemas gerados pela instabilidade do sinal analógico, optou-se por trocar os potenciômetros por encoders rotativos tendo em vista o melhor controle e estabilidade proporcionado pelo sinal digital. Além disso, diferente dos componentes anteriores, os encoders não possuem limite de giro e por isso não ficam limitados a um intervalo de atuação.
 
 ```
 Componentes:   
