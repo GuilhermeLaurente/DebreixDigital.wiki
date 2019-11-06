@@ -27,6 +27,8 @@ Componentes:
 - Jumpers
 ```  
 
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp.png" alt="drawing" width="800"/>
+
 ### Circuito Final
 
 ```
