@@ -24,13 +24,15 @@ Ao contrário dos hardwares de entrada, os hardwares de saída enviam informaç�
 
 ### Hardware de Processamento
 
-
+Trata-se dos componentes e equipamentos que executam e priorizam as tarefas do computador. Estes hardwares realizam cálculos matemáticos e lógicos para processar os comandos dados pelo usuário. São exemplos de hardware de processamento o processador, a placa de vídeo e a placa de áudio.
 
 ### Hardware de Armazenamento
 
-Além destas classificações pode se dividir os hardwares a partir das licenças de uso e distribuição
+Estes são os equipamentos responsáveis por registrar os dados seja de forma temporária ou permanente. O principal exemplos desta categoria é o HD (hard disc), além de pen drive e memória RAM.
 
 ### Hardware Livre
+
+Além das classificações anteriores, pode se dividir os hardwares a partir das licenças de uso e distribuição
 
 ***
 
