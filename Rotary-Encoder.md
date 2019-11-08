@@ -17,7 +17,4 @@ A comparação entre as duas ondas e a sequência dos níveis lógicos permite q
 ### Pinagem
 
 
-![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms1.gif)
-
-![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms2.gif)
 
