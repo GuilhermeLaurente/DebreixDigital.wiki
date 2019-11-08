@@ -8,9 +8,11 @@ Dessa forma quando o disco é girado pelo usuário a recepção do sinal se alte
 
 
 
-![](https://tecnoloxia.org/wp-content/uploads/QuadratureAnimation.gif)
+
 
 ![](https://tecnoloxia.org/wp-content/uploads/220px-Incremental_directional_encoder.gif)
+
+![](https://tecnoloxia.org/wp-content/uploads/QuadratureAnimation.gif)
 
 ![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms1.gif)
 
