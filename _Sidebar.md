@@ -8,7 +8,7 @@
 
 ### 2. [[O Hardware|O Hardware]]   
 2.1. [[Marchetaria|Marchetaria]]   
-2.1.3. [[O Processo|O Processo]]   
+2.1.3. [[A Caixinha|A Caixinha]]   
 2.2. [[Circuito Principal|Circuito Principal]]   
 2.3. [[Rotary Encoder|Rotary Encoder]]   
 2.4. [[Circuito Filtro|Circuito Filtro]]   
