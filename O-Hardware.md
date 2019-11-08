@@ -32,7 +32,7 @@ Estes são os equipamentos responsáveis por registrar os dados seja de forma te
 
 ### Hardware Livre
 
-Além das classificações anteriores, pode se dividir os hardwares a partir das licenças de uso e distribuição
+Além das classificações anteriores, pode se dividir os hardwares a partir das licenças de uso e distribuição. O hardwares livres ou open hardwares seguem a lógica dos softwares livres, ou seja, o usuário tem acesso a todas informações necessárias para replicar e/ou modificar o produto em questão. No caso dos hardwares entre estas informações está o diagrama esquemático do circuito, lista de componentes, layout das placas impressas entre outras mais específicas de cada hardware.
 
 ***
 
