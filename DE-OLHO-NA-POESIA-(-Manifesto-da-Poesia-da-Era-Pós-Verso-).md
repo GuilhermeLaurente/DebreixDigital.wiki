@@ -4,5 +4,6 @@ POESIA E VISUALIDADE: embora a questão não seja nada nova e muita água já te
 
 Retomando a questão POESIA: é poesia toda forma de organização sígnica com certo grau de complexidade que, visando a um fim estético, traz consigo uma carga conceitual, própria do mundo das palavras. É poesia tudo aquilo que o poeta quer que o seja; pelo simples fato de ele ser poeta, suas faturas serão poemas. Voltando à questão POESIA/OLHO: há três formas principais de visualidade na poesia: 1. Aquela evocada pelas palavras (a projeção de uma imagem na retina da mente - "fanopéia", Pound). 2. A emprestada ao poema, necessariamente, pelo registro da **escrita**. 3. A visualidade que entra como um propósito do fazedor, que explora os recursos da escrita, do desenho, da cor etc. Ela comparece tanto nos poemas figurativos como nas verdadeiras fusões de códigos. E a poesia que aqui se situa não teme as mais avançadas tecnologias; transita pelos vários meios; poesia aberta às possibilidades-mil do hoje. POESIA INTERSEMIÓTICA MULTI/INTERMÍDIA: a POESIA DA ERA PÓS-VERSO.
 
+Omar Khouri - 1997
 
 [http://www.nomuque.net/poesianamira/olhonapoesia.html](http://www.nomuque.net/poesianamira/olhonapoesia.html)
