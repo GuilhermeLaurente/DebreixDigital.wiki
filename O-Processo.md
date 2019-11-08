@@ -64,6 +64,6 @@ O fundo da caixa tem tanto função de fecha-la quanto de posicionar e acomodar 
 
 ### Knob
 
-As botoeiras, também conhecido como knobs, foram torneados em peroba rosa em forma de cone e posteriormente furados para serem acoplados nos encoders rotativos.
+As botoeiras, também conhecido como knobs, foram torneados em peroba rosa em forma de cone e posteriormente furados para serem acoplados nos encoders rotativos. Os knobs também passam pelo mesmo processo de acabamento que a caixinha, ou seja, são lixados e envernizados.
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/torno.jpg" alt="drawing" width="400"/>
