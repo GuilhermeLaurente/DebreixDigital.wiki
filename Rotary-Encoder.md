@@ -1,3 +1,5 @@
+### Funcionamento
+
 O rotary encoder ou chave rotativa é um componente que tem como função converter a atuação do usuário em impulsos elétricos de onda quadrada, ou seja, os sinais digitais são gerados a partir do movimento de rotação aplicado ao componente para então serem interpretados pelo Arduino.
 
 Para isso há um par de emissores infra-vermelho deslocados entre si e separados por um disco estriado de seus respectivos receptores.
@@ -12,6 +14,7 @@ A comparação entre as duas ondas e a sequência dos níveis lógicos permite q
 
 ![](https://tecnoloxia.org/wp-content/uploads/220px-Incremental_directional_encoder.gif)
 
+### Pinagem
 
 
 ![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms1.gif)
