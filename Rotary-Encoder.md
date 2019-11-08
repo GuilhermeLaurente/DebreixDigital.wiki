@@ -8,6 +8,8 @@ Dessa forma quando o disco é girado pelo usuário a recepção do sinal se alte
 
 ![](https://tecnoloxia.org/wp-content/uploads/QuadratureAnimation.gif)
 
+A comparação entre as duas ondas e a sequência dos níveis lógicos permite que o sistema perceba se a chave rotativa está sendo girada no sentido horário ou no sentido anti-horário, incrementando ou decrementando a variável correspondente no código do Arduino.
+
 ![](https://tecnoloxia.org/wp-content/uploads/220px-Incremental_directional_encoder.gif)
 
 
