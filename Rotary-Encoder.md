@@ -18,6 +18,8 @@ A comparação entre as duas ondas e a sequência dos níveis lógicos permite q
 
 ### Pinagem
 
+O encoder rotativo possui 5 pinos para conectar-se, onde 2 deles são destinados a alimentação do componente e os outros 3 aos sinais digitais enviados ao Arduino. Os pinos de alimentação são chamados VCC, que deve ser ligado a uma fonte de 5 volts, e GND que deve ser conectado ao terra ou polo negativo do circuito. Entre os pinos de sinal, o pino SW refere-se ao switcher, uma chave de pressão normalmente aberta (NA) também conhecida como push button. Já os pinos DT e CLK são responsáveis pelas ondas quadradas resultantes do giro do componente.
+
 ![](https://electropeak.com/learn/wp-content/uploads/2019/05/rotary_encoder_pinout.jpg)
 
 
