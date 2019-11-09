@@ -18,5 +18,6 @@ A comparação entre as duas ondas e a sequência dos níveis lógicos permite q
 
 ### Pinagem
 
+![](https://electropeak.com/learn/wp-content/uploads/2019/05/rotary_encoder_pinout.jpg)
 
 
