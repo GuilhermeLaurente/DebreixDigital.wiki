@@ -3,7 +3,7 @@
 ### 1. [[A Poesia|A Poesia]]    
 1.1. [[Poesia Concreta|Poesia Concreta]]       
 1.2. [[As Revistas de Invenção|As Revistas de Invenção]]   
-1.1.1[[Poesia Intersemiótica Inter/Multimídia da Era Pós-verso|Poesia Intersemiótica Inter/Multimídia da Era Pós-verso]] 
+1.1.1[[Poesia Intersemiótica Inter/Multimídia da Era Pós-verso|Poesia Intersemiótica Inter/Multimídia da Era Pós-verso]]   
 1.3. [[Gastão Debreix|Gastão Debreix]]   
 
 ### 2. [[O Hardware|O Hardware]]   
