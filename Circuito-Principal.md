@@ -33,15 +33,16 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp.png" alt="drawing" width="800"/>
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp_foto.jpg" alt="drawing" width="800"/>
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp_foto.jpg" alt="drawing" width="200"/>
 
 
 
 Este circuito resolveu o problema relativo a instabilidade do sistema anterior, principalmente devido ao encoder rotativo, porém trouxe outras problemáticas consigo:   
 
-1.
+1. Temperatura interna do processador:   
+A temperatura ideal recomendada pelo fabricante para obter-se o melhor desempenho do Raspberry é de 48°C. O sistema operacional Raspbian, uma das principais distribuições Linux para o microprocessador em questão, permite, via prompt, verificar a temperatura interna do processador.
 
-2.  
+2. Lentidão no processamento dos dados:    
 
 ### Circuito Final
 
