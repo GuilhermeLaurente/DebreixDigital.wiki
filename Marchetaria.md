@@ -8,6 +8,26 @@ O artefato mais antigo que utiliza a técnica da marchetaria data de 3000 a.C, e
 
 A marchetaria evoluiu, ao longo do tempo, juntamente com o desenvolvimento tecnológico dos materiais e ferramentas envolvidas no processo, que por possibilitarem cortes e traços mais precisos e eficientes resultam em um maior detalhamento e complexidade dos desenhos. Atualmente a técnica une o emprego de tecnologias, como computadores, softwares, máquinas fresadoras e de corte a laser, com a combinação e aplicação manual das partes da imagem machetada.
 
+Existem diversas técnicas diferentes consideradas marchetaria:
+
+* **Tarsia certosina**  
+Trata-se do recorte de elementos do material a ser utilizado (pedra, madeira, metal, etc.) e a devida incrustação em cavidades abertas nas superfícies maciças com o auxílio de formões ou ferramentas similares.
+
+* **Tarsia a toppo ou marquetery a bloc**   
+Feita a partir de blocos maciços de madeiras coladas. Esta é a técnica aplicada no desenvolvimento deste projeto.
+
+* **Tarsia geométrica**   
+Recorte de motivos geométricos para revestimento de móveis, lambris, caixas, painéis internos, mesas, cadeiras.
+
+* **Marqueterie de paille**   
+Marchetaria de palha (folhas de plantas desidratadas).
+
+* **Tarsia a incastro ou technique Boulle**   
+Recorte simultâneo das partes a serem montadas.
+
+* **Procéde classique ou element par element**   
+Recorte separado das partes a serem montadas e embutidas.
+
 ***
 
 fontes:   
