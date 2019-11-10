@@ -40,9 +40,10 @@ Componentes:
 Este circuito resolveu o problema relativo a instabilidade do sistema anterior, principalmente devido ao encoder rotativo, porém trouxe outras problemáticas consigo:   
 
 1. Temperatura interna do processador:   
-A temperatura ideal recomendada pelo fabricante para obter-se o melhor desempenho do Raspberry é de 48°C. O sistema operacional Raspbian, uma das principais distribuições Linux para o microprocessador em questão, permite, via prompt, verificar a temperatura interna do processador.
+A temperatura ideal recomendada pelo fabricante para obter-se o melhor desempenho do Raspberry é de 48°C. O sistema operacional Raspbian, uma das principais distribuições Linux para o microprocessador em questão, permite, via prompt, verificar a temperatura interna do processador. Após alguns testes, mesmo com refrigeração forçada através de um cooler, verificou-se que dentro da caixa de marchetaria o processador atingia picos de até 70°C, colocando em risco a integridade da placa.
 
 2. Lentidão no processamento dos dados:    
+Logo nos primeiros testes de interação com imagens ficou claro a dificuldade do Raspberry em interpretar os sinais de entradas da GPIO e executar os comandos no Processing, resultando em lentidão e travamento na renderização das imagens na tela.
 
 ### Circuito Final
 
