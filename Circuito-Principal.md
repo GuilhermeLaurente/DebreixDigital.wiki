@@ -35,6 +35,12 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_rasp_foto.jpg" alt="drawing" width="800"/>
 
+Este circuito resolveu o problema relativo a instabilidade do sistema anterior, principalmente devido ao encoder rotativo, porém trouxe outras problemáticas consigo:   
+
+1.
+
+2.  
+
 ### Circuito Final
 
 ```
