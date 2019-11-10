@@ -18,7 +18,9 @@ Se por um lado a leitura analógica tem uma resposta instantânea devido a alter
 
 ### Raspberry Pi
 
-Afim de solucionar os problemas gerados pela instabilidade do sinal analógico, optou-se por trocar os potenciômetros por encoders rotativos tendo em vista o melhor controle e estabilidade proporcionado pelo sinal digital. Além disso, diferente dos componentes anteriores, os encoders não possuem limite de giro e por isso não ficam limitados a um intervalo de atuação.
+Afim de solucionar os problemas gerados pela instabilidade do sinal analógico, optou-se por trocar os potenciômetros por encoders rotativos tendo em vista o melhor controle e estabilidade proporcionado pelo sinal digital. Além disso, diferente dos componentes anteriores, os encoders não possuem limite de giro e por isso não ficam limitados a um intervalo de atuação, assim como um push button acoplado.
+
+Sendo assim, optou-se por trocar também o microcontrolador (Arduino) pelo microprocessador Raspberry Pi 3 model B+ além dos componentes de interação. Com essa troca pretendia-se eliminar a necessidade do sistema ser conectado a um computador, ou seja, o Raspberry teria a função de processar os dados fazendo o papel do computador e unificando o sistema em um único aparelho.
 
 ```
 Componentes:   
