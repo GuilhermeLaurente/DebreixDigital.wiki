@@ -7,7 +7,6 @@ Componentes:
 - Arduino UNO   
 - Protoboard   
 - 2x Potenciômetro rotativo de 10k ohm   
-- Resistor 220 Ohms 
 - Jumpers
 ```   
 
@@ -27,7 +26,8 @@ Sendo assim, optou-se por trocar também o microcontrolador (Arduino) pelo micro
 Componentes:   
 - Raspberry Pi 3 model B+  
 - 2x Encoder rotativo
-- led branco alto brilho 
+- led branco alto brilho    
+- Resistor 220 Ohms   
 - Jumpers
 ```  
 
