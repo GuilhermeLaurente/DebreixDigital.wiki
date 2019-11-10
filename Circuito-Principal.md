@@ -6,7 +6,8 @@ O primeiro protótipo desenvolvido para o projeto usa como vetor de interação 
 Componentes:   
 - Arduino UNO   
 - Protoboard   
-- 2x Potenciômetro rotativo de 10k ohm 
+- 2x Potenciômetro rotativo de 10k ohm   
+- Resistor 220 Ohms 
 - Jumpers
 ```   
 
