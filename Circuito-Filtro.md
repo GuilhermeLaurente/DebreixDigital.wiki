@@ -17,4 +17,4 @@ Componentes:
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro.jpg" alt="drawing" width="200"/>
 
-![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms1.gif)
+![](https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/onda_quadrada.jpg)
