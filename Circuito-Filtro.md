@@ -18,5 +18,5 @@ O conjunto diodo, resistores e capacitor agem para que tanto os sinais digitais 
 
 ![](https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/onda_quadrada.jpg)
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro.jpg" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro.jpg" width="200"/>
 
