@@ -22,4 +22,20 @@ O encoder rotativo possui 5 pinos para conectar-se, onde 2 deles são destinados
 
 ![](https://electropeak.com/learn/wp-content/uploads/2019/05/rotary_encoder_pinout.jpg)
 
+### Especificações e características
 
+– Modelo: KY-040
+– Tensão máxima: 5VDC
+– Corrente máxima: 10mA
+– Pulsos por rotação: 20
+– Tipo de rotação: contínua
+– Comprimento do eixo: 10mm
+– Diâmetro do eixo: 5mm
+
+***
+
+
+fontes:   
+https://tecnoloxia.org/tag/sensor/page/2/
+http://www.technoblogy.com/show?1YHJ
+https://blogmasterwalkershop.com.br/arduino/como-usar-com-arduino-modulo-encoder-rotativo-ky-040/
