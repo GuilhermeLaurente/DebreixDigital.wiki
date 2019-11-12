@@ -13,7 +13,7 @@ Componentes:
 - 2x Capacitores 100 nF   
 ```
 
-<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro2.jpg" alt="drawing" width="400"/>
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro2.jpg" alt="drawing" width="800"/>
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro.jpg" alt="drawing" width="200"/>
 
