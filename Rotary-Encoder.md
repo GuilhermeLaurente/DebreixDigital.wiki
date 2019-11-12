@@ -1,4 +1,3 @@
-![](https://file.vishnumaiea.in/hardware/rotary-encoder/thumb/Rotary-Encoder_1_2_t.jpg)
 
 ### Funcionamento
 
