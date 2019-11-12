@@ -17,3 +17,9 @@ O refletir sobre a palavra terço, nos seus dois significados mais evidentes (o 
 Analogamente, Gastão Debreix prega em nosso olhar – e por que não em nossa alma? – sensações que não se despregam facilmente. Após ler seus textos e ver suas imagens fica colado em cada leitor ou observador o sentimento de que somos apenas um terço talvez privilegiado do universo da comunicação, integrado pelo emissor, pela obra e pelo receptor. Onde estamos nesse jogo? Talvez em todos os lugares ao mesmo tempo, como terço despregado da religião ou terço matemático pregado na parede da existência.
 
 **Oscar D’Ambrosio**, doutorando em Educação, Arte e História da Cultura na Universidade Mackenzie, é mestre em Artes Visuais pelo Instituto de Artes da UNESP. Integra a Associação Internacional de Críticos de Arte (AICA – Seção Brasil).
+
+
+***
+
+fonte:   
+https://www.gastaodebreix.com.br/textos/
