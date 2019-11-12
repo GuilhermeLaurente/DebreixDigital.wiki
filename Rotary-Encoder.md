@@ -24,13 +24,13 @@ O encoder rotativo possui 5 pinos para conectar-se, onde 2 deles são destinados
 
 ### Especificações e características
 
-– Modelo: KY-040
-– Tensão máxima: 5VDC
-– Corrente máxima: 10mA
-– Pulsos por rotação: 20
-– Tipo de rotação: contínua
-– Comprimento do eixo: 10mm
-– Diâmetro do eixo: 5mm
+– Modelo: KY-040   
+– Tensão máxima: 5VDC   
+– Corrente máxima: 10mA   
+– Pulsos por rotação: 20   
+– Tipo de rotação: contínua   
+– Comprimento do eixo: 10mm   
+– Diâmetro do eixo: 5mm   
 
 ***
 
