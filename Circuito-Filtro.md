@@ -6,6 +6,15 @@ Os sinais digitais devem ser interpretados pelo microcontrolador porém, devido 
 
  Visando minimizar ou até mesmo eliminar estes ruídos foi desenvolvido um circuito para filtrar os sinais priorizando as entradas desencadeadas pelo usuário.
 
+```
+Componentes:   
+- 4x Resistores 10000 Ohms   
+- 2x Diodo 1N4148   
+- 2x Capacitores 100 nF   
+```
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro2.jpg" alt="drawing" width="400"/>
+
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_filtro.jpg" alt="drawing" width="200"/>
 
 ![](http://www.technoblogy.com/pictures/kvm/rotaryencoderwaveforms1.gif)
