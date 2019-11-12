@@ -1,3 +1,4 @@
+![](http://www.technoblogy.com/pictures/kvm/fourrotaryencoders.jpg)
 
 ### Funcionamento
 
