@@ -37,7 +37,8 @@ Além das classificações anteriores, pode se dividir os hardwares a partir das
 ***
 
 fontes:   
-https://blog.bbbaterias.com.br/tipos-de-hardware/   
+https://hardwarelivreusp.org/  
 https://tecnoblog.net/311761/o-que-e-hardware/   
 https://pt.wikipedia.org/wiki/Hardware   
 https://pt.wikipedia.org/wiki/Hardware_livre
+https://www.embarcados.com.br/open-hardware-definicao/
