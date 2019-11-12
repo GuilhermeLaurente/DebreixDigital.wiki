@@ -1,4 +1,4 @@
-![](https://steemitimages.com/p/2bP4pJr4wVimqCWjYimXJe2cnCgnCf7dD6jioJvbP5f?format=match&mode=fit)
+![](https://file.vishnumaiea.in/hardware/rotary-encoder/thumb/Rotary-Encoder_1_2_t.jpg)
 
 ### Funcionamento
 
