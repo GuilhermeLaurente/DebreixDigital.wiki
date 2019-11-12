@@ -54,3 +54,5 @@ Componentes:
 - 2x Encoder rotativo
 - Jumpers
 ```  
+
+<img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_final.jpg" alt="drawing" width="800"/>
