@@ -1,6 +1,6 @@
 O movimento concretista desenvolve- se como um projeto poético muito singular do território brasileiro. Dentro das diversas manifestações artísticas que se formaram com as vanguardas modernistas, muito influenciadas pela produção européia, o concretismo cria uma identidade própria, elaborada paralela e autonomamente.
 
-A reformulação poética na qual o movimento se propôs dá novas funcionalidades aos versos tradicionais, onde a ênfase ao tempo e linearidade são confrontados por um novo apelo à exploração estética, sonora e semântica das palavras e versos. Cria assim, uma área linguística capaz de captar esse intento chamando-o de "verbivocovisual", termo cunhado por James Joyce para expressar esse aspecto da poesia que opera tanto com a comunicação verbal quanto a não- verbal. 
+A reformulação poética na qual o movimento se propôs dá novas funcionalidades aos versos tradicionais, onde a ênfase ao tempo e linearidade são confrontados por um novo apelo à exploração estética, sonora e semântica das palavras e versos. Cria assim, uma área linguística capaz de captar esse intento chamando-o de "verbivocovisual", termo cunhado por [[James Joyce|James Joyce]] para expressar esse aspecto da poesia que opera tanto com a comunicação verbal quanto a não- verbal. 
 
 Não somente as palavras recebem diferente trato, mas a composição total do poema também é repensada, valorizando a unidade entre fundo e imagem, a proximidade e distanciamento deliberadamente utilizados segundo princípios da Gestalt.
 
