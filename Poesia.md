@@ -1,16 +1,7 @@
 ```
 
 ```
-```
-  Poesia = loadImage("pp.png");
-  pOesia = loadImage("oo.png");
-  poEsia = loadImage("ee.png");
-  poeSia = loadImage("ss.png");
-  poesIa = loadImage("ii.png");
-  poesiA = loadImage("aa.png");
-  POESIA = loadImage("pingo.png");
-  cardeal = loadImage("poesia_cardeal_cardeal.png");
-```
+
 ```
 PImage Poesia, pOesia, poEsia, poeSia, poesIa, poesiA, POESIA,cardeal; 
 
@@ -26,7 +17,16 @@ boolean aa = false;
 
 PoesiaCardeal poesiacardeal;
 ```
-
+```
+  Poesia = loadImage("pp.png");
+  pOesia = loadImage("oo.png");
+  poEsia = loadImage("ee.png");
+  poeSia = loadImage("ss.png");
+  poesIa = loadImage("ii.png");
+  poesiA = loadImage("aa.png");
+  POESIA = loadImage("pingo.png");
+  cardeal = loadImage("poesia_cardeal_cardeal.png");
+```
 ```
 class PoesiaCardeal
 {
