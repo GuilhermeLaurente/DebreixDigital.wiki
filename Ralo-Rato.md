@@ -25,26 +25,33 @@ background(255);
 ```
     pushMatrix();
     translate(width/2, height/2);
-    rotate(radians(giro*mouse));
+    rotate(radians(giro*raio1));
     image(r1, 0, 0);
     popMatrix();
+```
+
+```
 
     pushMatrix();
     translate(width/2, height/2);
-    rotate(radians(giro*mou));
+    rotate(radians(giro*raio2));
     image(r2, 0, 0);
     popMatrix();
+```
 
+```
     pushMatrix();
     translate(width/2, height/2);
-    rotate(radians(giro*m));
+    rotate(radians(giro*raio3));
     image(r3, 0, 0);
     popMatrix();
+```
 
+```
     pushMatrix();
     translate(width/2, height/2);
     image(frente, 0, 0);
-    rotate(radians(-giro*mouse));
+    rotate(radians(-giro*raio1));
     image(texto, 0, 0);
     popMatrix();
 ```
