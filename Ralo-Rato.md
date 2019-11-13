@@ -5,11 +5,11 @@ RaloRato ralo;
 ```
 
 ```
-  frente = loadImage("frente.png");
-  texto = loadImage("texto.png");
-  r1 = loadImage("r1.png");
-  r2 = loadImage("r2.png");
-  r3 = loadImage("r3.png");
+frente = loadImage("frente.png");
+texto = loadImage("texto.png");
+r1 = loadImage("r1.png");
+r2 = loadImage("r2.png");
+r3 = loadImage("r3.png");
 ```
 
 ```
@@ -34,11 +34,11 @@ background(255);
 ```
 
 ```
-    raio1 = int(encoder1*0.3);
-    raio2 = int(encoder2);
-    if(raio1 > 10){
-    raio3 = int(encoder2*0.3);
-    }
+raio1 = int(encoder1*0.3);
+raio2 = int(encoder2);
+if(raio1 > 10){
+  raio3 = int(encoder2*0.3);
+}
 ```
 
 ```
@@ -76,7 +76,7 @@ background(255);
 ```
 
 ```
-    giro = giro+1;
+giro = giro+1;
 ```
 
 Código completo:   
