@@ -19,3 +19,10 @@ Por sua vez, Roman Jakonson, no ensaio _Essais de Linguistique Générale_, dife
 > O primeiro desses dois fatores, a ‘seleção’, ‘é produzido sobre a base da equivalência, da similaridade e da dessemelhança, da sinonímia e da antonímia’ enquanto no segundo, a ‘combinação’, a construção de toda a cadeia ‘repousa sobre a contiguidade’: estudando o papel desses dois fatores na linguagem poética, torna-se claro que ‘a função poética projeta o princípio da equivalência do eixo da seleção sobre o eixo da combinação’. A equivalência é promovida ao nível de procedimento constitutivo da seqüência.
 
 Haroldo de Campos no livro Morfologia do Macunaíma afirma sobre o assunto que “... a mensagem se volta sobre si mesma, para o seu aspecto sensível, para a sua configuração... Na poesia ela deve ocupar posição determinante [...] põe em evidência o lado palpável dos signos”
+
+O poeta e escritor Omar Khouri, em sua tese de doutorado POESIA VISUAL BRASILEIRA: Uma Poesia na Era Pós Verso, define poesia como "todo o complexo
+sígnico que implica alto grau de elaboração, resultante de um processo
+dialético onde interagem cerebralismo e sensibilidade e que, dirigindo-se ao
+espírito, não traz consigo utilidade prática".
+
+Sendo assim, pode se dizer que a linguagem poética projeta significantes para o imaginário do leitor pela semalhança de qualidades, provocando ideias e sentimentos.
