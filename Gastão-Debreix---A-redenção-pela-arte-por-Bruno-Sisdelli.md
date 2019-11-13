@@ -21,3 +21,10 @@ Multifacetada como é, a arte de Gastão Debreix já teve seu valor reconhecido 
 Além da criação artística em si, ele se dedica a ensinar o que sabe a outras pessoas. É professor da Divisão de Ensino às Artes da prefeitura de Bauru e do curso de Design do IESB, além de dar aulas de marchetaria em sua casa. O trabalho de lecionar provavelmente tem a ver com o fato de Gastão acreditar que a arte é elemento essencial no aprendizado das pessoas. “[A arte] tinha que ser mais bombardeada na cabeça do ser humano, para o ser humano ser mais sensível, mais cordial”, diz. “Ela pode salvar vidas. Mal acho que não faz. Que nem canja de galinha”.
 
 Para quem quiser conhecer a obra de Gastão Debreix mais a fundo, uma boa dica é o livro Razão e sensibilidade, que reúne vários trabalhos do artista e está disponível na internet em versão digitalizada.
+
+Bruno Sisdelli - 2013
+
+***
+
+fonte:   
+https://curtabauru.wordpress.com/2013/07/16/gastao-debreix-a-redencao-pela-arte/
