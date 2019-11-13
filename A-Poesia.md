@@ -23,6 +23,8 @@ Haroldo de Campos no livro Morfologia do Macunaíma afirma sobre o assunto que �
 O poeta e escritor Omar Khouri, em sua tese de doutorado POESIA VISUAL BRASILEIRA: Uma Poesia na Era Pós Verso, define poesia como "todo o complexo
 sígnico que implica alto grau de elaboração, resultante de um processo
 dialético onde interagem cerebralismo e sensibilidade e que, dirigindo-se ao
-espírito, não traz consigo utilidade prática".
+espírito, não traz consigo utilidade prática". Ainda acrescenta em seu texto de OLHO NA POESIA: 
+
+>é poesia toda forma de organização sígnica com certo grau de complexidade que, visando a um fim estético, traz consigo uma carga conceitual, própria do mundo das palavras. É poesia tudo aquilo que o poeta quer que o seja; pelo simples fato de ele ser poeta, suas faturas serão poemas.
 
 Sendo assim, pode se dizer que a linguagem poética projeta significantes para o imaginário do leitor pela semalhança de qualidades, provocando ideias e sentimentos.
