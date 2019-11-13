@@ -1,0 +1,21 @@
+A poesia
+
+Segundo Paul Valéry o termo _poética_ pode ser aplicado a todas áreas do fazer artístico e define a poesia como a arte da linguagem caracterizada pelos seguintes pontos:   
+* Conservação da forma   
+* Composição entre som e sentido   
+* Produção de efeitos psíquicos
+
+Já Erza Pound, em seu livro Abc da Literatura, traduzido por Augusto de Campos e José Paulo Paes, destaca 3 principais meios para que a linguagem carregue o máximo de significados:
+> 1. Projetar o objeto (fixo ou em movimento) na imaginação
+> visual.   
+> 2. Produzir correlações emocionais por intermédio do som
+> e do ritmo da fala.   
+> 3. Produzir ambos os efeitos estimulando as associações
+> (intelectuais ou emocionais) que permaneceram na
+> consciência do receptor em relação às palavras ou
+> grupos de palavras efetivamente empregados.   
+
+Por sua vez, Roman Jakonson, no ensaio _Essais de Linguistique Générale_, diferencia a função poética de outros tipos de uso da linguagem a partir de dois fatores:
+> O primeiro desses dois fatores, a ‘seleção’, ‘é produzido sobre a base da equivalência, da similaridade e da dessemelhança, da sinonímia e da antonímia’ enquanto no segundo, a ‘combinação’, a construção de toda a cadeia ‘repousa sobre a contiguidade’: estudando o papel desses dois fatores na linguagem poética, torna-se claro que ‘a função poética projeta o princípio da equivalência do eixo da seleção sobre o eixo da combinação’. A equivalência é promovida ao nível de procedimento constitutivo da seqüência.
+
+Haroldo de Campos no livro Morfologia do Macunaíma afirma sobre o assunto que “... a mensagem se volta sobre si mesma, para o seu aspecto sensível, para a sua configuração... Na poesia ela deve ocupar posição determinante [...] põe em evidência o lado palpável dos signos”
