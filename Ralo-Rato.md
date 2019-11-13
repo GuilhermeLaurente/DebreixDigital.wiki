@@ -1,4 +1,18 @@
 ```
+PImage frente, texto, r1, r2, r3;
+int giro, raio1, raio2, raio3;
+RaloRato ralo;
+```
+
+```
+  frente = loadImage("frente.png");
+  texto = loadImage("texto.png");
+  r1 = loadImage("r1.png");
+  r2 = loadImage("r2.png");
+  r3 = loadImage("r3.png");
+```
+
+```
 class RaloRato
 {
   void rato()
@@ -8,6 +22,11 @@ class RaloRato
 
   }
 }
+```
+
+```
+ralo = new RaloRato();
+ralo.rato();
 ```
 
 ```
