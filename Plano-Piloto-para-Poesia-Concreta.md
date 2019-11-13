@@ -20,6 +20,9 @@ Haroldo de Campos
 
 post-scriptum 1961: “sem forma revolucionária não há arte revolucionária” (maiacóvski).
 
+<img src="https://teatropoliticaepoesia.files.wordpress.com/2017/04/plano_piloto1.jpg" alt="drawing" width="200"/><img src="https://teatropoliticaepoesia.files.wordpress.com/2017/04/plano_piloto2.jpg" alt="drawing" width="200"/>
+
 
 ***
-fonte: http://tropicalia.com.br/leituras-complementares/plano-piloto-para-poesia-concreta
+fontes:   
+http://tropicalia.com.br/leituras-complementares/plano-piloto-para-poesia-concreta   https://teatropoliticaepoesia.wordpress.com/2017/04/21/plano-piloto-para-poesia-concreta-1958/
