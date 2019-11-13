@@ -28,3 +28,9 @@ espírito, não traz consigo utilidade prática". Ainda acrescenta em seu texto 
 >é poesia toda forma de organização sígnica com certo grau de complexidade que, visando a um fim estético, traz consigo uma carga conceitual, própria do mundo das palavras. É poesia tudo aquilo que o poeta quer que o seja; pelo simples fato de ele ser poeta, suas faturas serão poemas.
 
 Sendo assim, pode se dizer que a linguagem poética projeta significantes para o imaginário do leitor pela semalhança de qualidades, provocando ideias e sentimentos.
+
+
+***
+
+fontes:   
+Dissertação de Eloah Franco de Freitas, [A REVISTA ARTÉRIA: UMA AMOSTRAGEM DAS POÉTICAS INTERSEMIÓTICAS DOS ANOS ‘70 AOS ‘90](https://repositorio.unesp.br/bitstream/handle/11449/87015/freitas_ef_me_ia.pdf?sequence=1)
