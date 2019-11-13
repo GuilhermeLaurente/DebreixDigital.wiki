@@ -1,8 +1,4 @@
 ```
-
-```
-
-```
 PImage Poesia, pOesia, poEsia, poeSia, poesIa, poesiA, POESIA,cardeal; 
 
 int p, o, e, s, i, a;
