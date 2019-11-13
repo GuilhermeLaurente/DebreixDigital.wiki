@@ -19,7 +19,12 @@
 2.4. [[Circuito Filtro|Circuito Filtro]]   
 
 ### 3. [[O Software|O Software]]   
-3.1. [[Gimp|Gimp]]   
+
 3.2. [[IDE Arduino|IDE Arduino]]   
 3.3. [[Processing|Processing]]   
+3.3.1. [[Ralo Rato |Ralo Rato ]]   
+3.3.2. [[Poesia |Poesia ]]   
+3.3.3. [[Enigma |Enigma ]]   
+3.3.4. [[Poesia Dado |Poesia Dado ]]   
+3.3.5. [[Complexo Ver |Complexo Ver ]] 
 3.4. [[GitHub|GitHub]]   
