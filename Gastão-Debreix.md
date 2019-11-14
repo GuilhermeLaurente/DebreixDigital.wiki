@@ -1,4 +1,9 @@
-Gastão Debreix nasceu em 1960 na cidade de Guaiçara, interior de São Paulo. Ainda criança, já em Pirajuí,
+Gastão Debreix nasceu em 1960 na cidade de Guaiçara, interior de São Paulo. Ainda criança, em Pirajuí, Gastão se encontrava imerso num ambiente artístico devido aos pais, alunos do extinto curso de Artes Industriais na Universidade de Ribeirão Preto. O artista conta em [[entrevista|Gastão Debreix A redenção pela arte por Bruno Sisdelli]] que sua casa seria como extensão do câmpus, onde seus pais desenvolviam trabalhos de cerâmica, gravura, entalhe, entre outros.
+
+Quando jovem, Debreix veio a ser aluno do próprio pai no curso de marcenaria da Escola Industrial de Pirajuí e desde então passou a cerca-se de técnicas e processos industriais que mais tarde viriam a ser incorporadas em suas obras. Após o fechamento da escola, seu pai montou uma oficina nos fundos da casa, continuou a dar aulas e trabalhar como mestre marceneiro. Dessa forma, trabalhando com seu pai, Gastão pôde desenvolver não apenas suas técnicas e habilidades como também a paixão pela arte e pelo ensino.
+
+Em 1985, Debreix começou a trabalhar como agente de segurança na penitenciária “Dr. Luiz Gonzaga de Oliveira” em Pirajuí com o objetivo de ter um salário fixo que pudesse financiar seus estudos.  No ano de 1989, com 27 anos, Gastão ingressou no curso de Educação Artística da Unesp de Bauru.
+
 
 ### Tramas
 
@@ -6,6 +11,10 @@ Gastão Debreix nasceu em 1960 na cidade de Guaiçara, interior de São Paulo. A
 
 ### Poesia Visual
 
+
+Formação:   
+Educação artística, habilitação em Artes Plásticas.   
+Unesp Bauru, 1992   
 
 Participações:   
 * Revista Artéria – Sons & Dons – Ano I nº1 – Agosto 1990, Secretaria da Cultura de Santos SP.   
