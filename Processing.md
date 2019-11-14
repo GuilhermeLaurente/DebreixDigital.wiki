@@ -20,7 +20,7 @@ Já a saída de dados classifica-se em três grupos distintos:
 
 O Processing também possibilita o desenvolvimento de aplicações web – juntamente com `JavaScript` e `HTML`, forma-se o `Processing.js`. A linguagem utiliza os padrões da web, sem necessitar de nenhum plug-in e podendo ser executada por qualquer navegador compatível com HTML5, incluindo as versões atuais de Firefox, Safari, Chrome, Opera e Internet Explorer. Da mesma forma também pode-se desenvolver aplicativos para dispositivos móveis com o sistema operacional Android através da IDE Eclipse e uma biblioteca denominada Processing.core.
 
-Sendo assim percebe-se que são inúmeras as formas de aplicação do Processing, a quantidade de material e exemplos para estudos no próprio site dos criadores é uma das vantagens de utilizar a linguagem. Desde os primeiros passos à programação, é possível ver resultados que de certa forma animam o desenvolvedor a “soltar” sua criatividade – por mais que a linguagem seja simples, permite que o artista, o programador e o estudante criem projetos complexos.
+Sendo assim percebe-se que as inúmeras formas de aplicação do Processing, além da quantidade de material e exemplos para estudos tanto no próprio site dos criadores quanto em fóruns e comunidades dedicadas ao assunto. Apesar da linguagem simples, voltada a não-programadores e iniciantes, o Processing permite que o usuário desenvolva projetos criativos dos mais simples aos extremamente complexos.
 
 ***
 
