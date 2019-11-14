@@ -1,4 +1,11 @@
-Gastão Debreix nasceu em 1960 Guaiçara, interior de São Paulo
+Gastão Debreix nasceu em 1960 na cidade de Guaiçara, interior de São Paulo. Ainda criança, já em Pirajuí,
+
+### Tramas
+
+### Madeira
+
+### Poesia Visual
+
 
 Participações:   
 * Revista Artéria – Sons & Dons – Ano I nº1 – Agosto 1990, Secretaria da Cultura de Santos SP.   
