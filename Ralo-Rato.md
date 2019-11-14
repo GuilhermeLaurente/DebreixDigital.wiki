@@ -1,9 +1,10 @@
+
 ```
 PImage frente, texto, r1, r2, r3;
 int giro, raio1, raio2, raio3;
 RaloRato ralo;
 ```
-
+Cria as variáveis que são utilizadas no decorrer do código, sendo as variáveis `frente`, `texto`, `r1`, `r2` e `r3` responsáveis por carregar imagens, as variáveis `giro`, `raio1`, `raio2` e `raio3` por carregar números inteiros e a variável `ralo` refere-se a classe `RaloRato`.
 ```
 frente = loadImage("frente.png");
 texto = loadImage("texto.png");
@@ -11,7 +12,7 @@ r1 = loadImage("r1.png");
 r2 = loadImage("r2.png");
 r3 = loadImage("r3.png");
 ```
-
+Carrega as [[imagens|Imagens_Ralo Rato]] .png em suas respectivas variáveis para que possam ser manipuladas pelo código.
 ```
 class RaloRato
 {
