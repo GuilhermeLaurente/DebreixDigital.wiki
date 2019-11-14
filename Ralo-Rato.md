@@ -24,16 +24,16 @@ class RaloRato
   }
 }
 ```
-
+Cria a classe `RaloRato` e a função `rato()`, responsáveis por agrupar os comandos da presente interação.
 ```
 ralo = new RaloRato();
 ralo.rato();
 ```
-
+Carrega a variável `ralo` com uma nova instância da classe `RaloRato` e a seguir chama a função `rato` através da variável `ralo`.
 ```
 background(255);
 ```
-
+Define como branco a cor de fundo da tela
 ```
 raio1 = int(encoder1*0.3);
 raio2 = int(encoder2);
@@ -41,7 +41,7 @@ if(raio1 > 10){
   raio3 = int(encoder2*0.3);
 }
 ```
-
+Carrega a variável `raio1` com a variável `encoder1` arredondado para inteiros e multiplicado por `0.3` e a variável `raio2` com a variável `encoder2` arredondado para inteiros. Se a variável `raio1` é maior que `10` unidades então carrega a variável `raio3` com a variável `encoder2` arredondado para inteiros e multiplicados por `0.3`.
 ```
     pushMatrix();
     translate(width/2, height/2);
