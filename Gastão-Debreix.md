@@ -2,7 +2,8 @@ Gastão Debreix nasceu em 1960 na cidade de Guaiçara, interior de São Paulo. A
 
 Quando jovem, Debreix veio a ser aluno do próprio pai no curso de marcenaria da Escola Industrial de Pirajuí e desde então passou a cerca-se de técnicas e processos industriais que mais tarde viriam a ser incorporadas em suas obras. Após o fechamento da escola, seu pai montou uma oficina nos fundos da casa, continuou a dar aulas e trabalhar como mestre marceneiro. Dessa forma, trabalhando com seu pai, Gastão pôde desenvolver não apenas suas técnicas e habilidades como também a paixão pela arte e pelo ensino.
 
-Em 1985, Debreix começou a trabalhar como agente de segurança na penitenciária “Dr. Luiz Gonzaga de Oliveira” em Pirajuí com o objetivo de ter um salário fixo que pudesse financiar seus estudos.  No ano de 1989, com 27 anos, Gastão ingressou no curso de Educação Artística da Unesp de Bauru.
+Em 1985, Debreix começou a trabalhar como agente de segurança na penitenciária “Dr. Luiz Gonzaga de Oliveira” em Pirajuí com o objetivo de ter um salário fixo que pudesse financiar seus estudos.  No ano de 1989, com 27 anos, Gastão ingressou no curso de Educação Artística da Unesp de Bauru. Porém, mais do que apenas bancar as viagens noturnas de Pirajuí a Bauru para frequentar as aulas, o presídio permitiu que Gastão estivesse novamente em meio a uma oficina, dessa vez como responsável do setor de serigrafia. Assim aprendeu junto aos detentos a técnica que seria um de seus principais meios de expressão durante sua carreira artística.
+
 
 
 ### Tramas
