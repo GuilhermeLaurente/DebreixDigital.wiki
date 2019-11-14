@@ -1,3 +1,5 @@
+Gastão Debreix nasceu em 1960 Guaiçara, interior de São Paulo
+
 Participações:   
 * Revista Artéria – Sons & Dons – Ano I nº1 – Agosto 1990, Secretaria da Cultura de Santos SP.   
 * XV Sarp – Salão de Arte Contemporânea de Ribeirão Preto – 17/8 a 17/9/1990, Casa da Cultura.   
