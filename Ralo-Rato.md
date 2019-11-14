@@ -49,7 +49,7 @@ Carrega a variável `raio1` com a variável `encoder1` arredondado para inteiros
     image(r1, 0, 0);
     popMatrix();
 ```
-
+Centraliza e rotaciona, no ângulo resultante em radianos da multiplicação da variável `giro` pela variável `raio1`, a renderização da imagem carregada na variável `r1`. 
 ```
 
     pushMatrix();
@@ -58,7 +58,7 @@ Carrega a variável `raio1` com a variável `encoder1` arredondado para inteiros
     image(r2, 0, 0);
     popMatrix();
 ```
-
+Centraliza e rotaciona, no ângulo resultante em radianos da multiplicação da variável `giro` pela variável `raio2`, a renderização da imagem carregada na variável `r2`. 
 ```
     pushMatrix();
     translate(width/2, height/2);
@@ -66,7 +66,7 @@ Carrega a variável `raio1` com a variável `encoder1` arredondado para inteiros
     image(r3, 0, 0);
     popMatrix();
 ```
-
+Centraliza e rotaciona, no ângulo resultante em radianos da multiplicação da variável `giro` pela variável `raio3`, a renderização da imagem carregada na variável `r3`. 
 ```
     pushMatrix();
     translate(width/2, height/2);
@@ -75,10 +75,12 @@ Carrega a variável `raio1` com a variável `encoder1` arredondado para inteiros
     image(texto, 0, 0);
     popMatrix();
 ```
-
+Centraliza e rotaciona, no ângulo resultante em radianos da multiplicação da variável `giro` pela variável `raio1` por `-1`, a renderização da imagem carregada na variável `texto`. 
 ```
 giro = giro+1;
 ```
+Incrementa a variável `giro` em `1` a cada _loop_ do código.
+
 
 Código completo:   
 [ralo_rato.pde](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/ralo_rato.pde)
