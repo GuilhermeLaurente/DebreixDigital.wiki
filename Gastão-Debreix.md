@@ -6,7 +6,7 @@ Em 1985, Debreix começou a trabalhar como agente de segurança na penitenciári
 
 
 
-### Tramas
+# Tramas
 
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/trama_sesc.jpg)   
 ```
@@ -42,7 +42,8 @@ e terra sobre tecido colado em papel – 2002
 tiragem: 1/1     
 ```
 
-### Madeira
+# Madeira
+
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/3x4-face-perfil.jpg)
 ```
 Retrato 3 x 4 – Perfil e Topo
@@ -77,7 +78,7 @@ Mesa Ralo Rato
 1996
 ```
 
-### Poesia Visual
+# Poesia Visual
 
 
 Formação:   
