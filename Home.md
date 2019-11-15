@@ -9,9 +9,4 @@ O projeto Debreix Digital explora a intersecção entre as linguagens poética, 
 ### Palavras chave
 * Poesia Visual, Interatividade, Arte digital, Arduino, Processing
 
-***
-
-* [[Introdução e Justificativa|Introdução e Justificativa]]   
-* [[Referencial Teórico|Referencial Teórico]]   
-* [[Objetivos|Objetivos]]   
-* [[Hipóteses|Hipóteses]]   
+*** 
