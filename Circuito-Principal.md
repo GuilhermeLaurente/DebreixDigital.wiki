@@ -22,11 +22,13 @@ Afim de solucionar os problemas gerados pela instabilidade do sinal analógico, 
 
 Sendo assim, optou-se por trocar também o microcontrolador (Arduino) pelo microprocessador Raspberry Pi 3 model B+ além dos componentes de interação. Com essa troca pretendia-se eliminar a necessidade do sistema ser conectado a um computador, ou seja, o Raspberry teria a função de processar os dados fazendo o papel do computador e unificando o sistema em um único aparelho.
 
+Além disso, foi acrescentado um LED Branco com a intenção de que a interface física possua um feedback visual com relação ao funcionamento do sistema.
+
 ```
 Componentes:   
 - Raspberry Pi 3 model B+  
 - 2x Encoder rotativo
-- led branco alto brilho    
+- LED Branco alto brilho    
 - Resistor 220 Ohms   
 - Jumpers
 ```  
@@ -47,14 +49,21 @@ Logo nos primeiros testes de interação com imagens ficou claro a dificuldade d
 
 ### Circuito Final
 
-Com o objetivo de sanar os problemas citados no circuito anterior decidiu-se por voltar ao Arduino UNO R3 porém mantendo os rotary encoders, ao invés dos potenciômetros. Dessa forma pode-se garantir a precisão do sinal digital dos encoders, a eficiência no recebimento de sinais de entrada (INPUT) do Arduino e a velocidade de processamento de dados e renderização das imagens proporcionada pelo computador.
+Com o objetivo de sanar os problemas citados no circuito anterior decidiu-se por voltar ao Arduino UNO R3 porém mantendo os rotary encoders, ao invés dos potenciômetros. Dessa forma pode-se garantir a precisão do sinal digital dos encoders, a eficiência no recebimento de sinais de entrada (INPUT) do Arduino e a velocidade de processamento de dados e renderização das imagens proporcionada pelo computador. 
+
+Além disso, o LED Branco de altro brilho foi trocado por um LED RGB com o objetivo de aumentar os feedbacks possíveis, por exemplo o incremento e decremento de variáveis geram respostas luminosas diferentes. 
  
 ```
 Componentes:   
 - Arduino UNO   
-- Mini Protoboard   
-- 2x Encoder rotativo
-- Jumpers
+- 2x Mini Protoboard   
+- 2x Encoder rotativo   
+- 2x Capacitor 100nF   
+- 2x Diodo 1N4148   
+- 1x LED RGB
+- 3x Resistor 220 Ohms   
+- 4x Resistor 10k Ohms
+- Jumpers   
 ```  
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_final.jpg" alt="drawing" width="800"/>
