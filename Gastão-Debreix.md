@@ -79,13 +79,54 @@ Mesa Ralo Rato
 ```
 
 # Poesia Visual
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/dialogo.jpg)
+```
+Diálogo
+70 x 50 cm – serigrafia sobre papel – 1990
+tiragem: 10
+Publicado em Revista Artéria 7
+São Paulo: Nomuque edições. Segundo semestre de 1991
+```
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/poesia-web.jpg)
+```
+1,5 m de poesia
+42 x 32 cm – serigrafia sobre papel – 1996
+Inspirado no soneto Fita Métrica 1,40 m, de Paulo Miranda
+tiragem 10 exemplares
+Publicado em Revista Artéria 9
+São Paulo: Nomuque edições. Segundo semestre de 2007
+```
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/poesia-dado-1200.jpg)
+```
+Poesia Dado – fotografia e arte digital – 2010
+```
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/marca_cardeal-300x288.jpg)   
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/poesia.jpg)
+```
+Poesia
+15 x 21 cm – serigrafia sobre papel – 1991
+Publicado em Revista Artéria 6 (Quadradão) 31 x 31
+São Paulo: Nomuque edições – 15/4/1993, Augôsto Augusta, MIS, SP
+```
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/poesia_10_07_1_web.jpg)   
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/debreix-03.png)
+``` 
+Por do Sol
+22 x 16 cm – original em letra transferível, serigrafia sobre papel – 1988
+Publicado em Revista Artéria 5 – Fantasma, 1988
+```
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/poesia_10_07_2web.jpg)
+```
+Varal
+22 x 16 cm – original em letra transferível, serigrafia sobre papel  – 1988
+Publicado em Revista Artéria 5 – Fantasma, 1988
+```
 
-
-Formação:   
+**Formação:**   
 Educação artística, habilitação em Artes Plásticas.   
 Unesp Bauru, 1992   
 
-Participações:   
+**Participações:**   
 * Revista Artéria – Sons & Dons – Ano I nº1 – Agosto 1990, Secretaria da Cultura de Santos SP.   
 * XV Sarp – Salão de Arte Contemporânea de Ribeirão Preto – 17/8 a 17/9/1990, Casa da Cultura.   
 * Revista Artéria 5 (Fantasma) Poesia Visual. São Paulo: Nomuque edições, 74/91 de 10 a 21/4/1991, Masp SP.   
