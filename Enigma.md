@@ -2,6 +2,9 @@
 PImage E, N, I, G, M, A, fim;
 Enigma enigma;
 ```
+
+Cria as variáveis que são utilizadas no decorrer do código, sendo as variáveis `E`, `N`, `I`, `G`, `M`, `A` e `fim` responsáveis por carregar imagens e a variável `enigma` refere-se a classe `Enigma`.
+
 ```
   E = loadImage("E.png");
   N = loadImage("N.png");
@@ -11,6 +14,9 @@ Enigma enigma;
   A = loadImage("A.png");
   fim = loadImage("enigmaa.png");
 ```
+
+Carrega as [[imagens|Imagens_Enigma]] `.png` em suas respectivas variáveis para que possam ser manipuladas pelo código.
+
 ```
     enigma= new Enigma();
     enigma.E();
@@ -20,6 +26,9 @@ Enigma enigma;
     enigma.M();
     enigma.A();
 ```
+
+Carrega a variável `enigma` com uma nova instância da classe `Enigma` e a seguir chama as funções `E`, `N`, `I`, `G`, `M` e `A` através da variável `enigma`.
+
 ```
 class Enigma {
 
@@ -46,6 +55,9 @@ class Enigma {
  }
 }
 ```
+
+Cria a classe `Enigma` e as funções `E()`, `N()`, `I()`, `G()`, `M()`, `A()`, responsáveis por agrupar os comandos da presente interação.
+
 ```
  void E() {
     pushMatrix(); 
