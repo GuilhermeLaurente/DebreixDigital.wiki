@@ -15,7 +15,7 @@ II Studio Internacional de Tecnologias de Imagem
 Unesp/Sesc Pompéia SP – 1991   
 ```
 
-![](https://https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/jornal_trama.jpg)   
+![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/jornal_trama.jpg)   
 ```
 Trama – detalhe – jornal trançado   
 II Studio Internacional de Tecnologias de Imagem   
@@ -31,12 +31,14 @@ Trama Jornalística
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/organica-800.jpg)   
 ```
 Trama Orgânica
-100 x 72 cm – serigrafia com terra, areia, carvão, cinza, tijolos, cerâmicas maceradas e tinta vinílica sobre tela – 2011     
+100 x 72 cm – serigrafia com terra, areia, carvão,   
+cinza, tijolos, cerâmicas maceradas e tinta vinílica sobre tela – 2011     
 ```
 
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/01/DSC_0871.jpg)   
 ```
-30 x 20 cm – serigrafia com pó de serra, areia, carvão e terra sobre tecido colado em papel – 2002
+30 x 20 cm – serigrafia com pó de serra, areia, carvão   
+e terra sobre tecido colado em papel – 2002
 tiragem: 1/1     
 ```
 
