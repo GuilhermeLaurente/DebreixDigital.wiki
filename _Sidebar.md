@@ -1,9 +1,8 @@
 [[Home|Home]]
 
 ### 1. [[A Poesia|A Poesia]]    
+
 1.1. [[Poesia Concreta|Poesia Concreta]]       
-1.2. [[Poesia Intersemiótica Inter/Multimídia da Era Pós-verso|Poesia Intersemiótica Inter/Multimídia da Era Pós-verso]]   
-1.1.1. [[Revistas na Era-Pós Verso|Revistas na Era-Pós Verso]]   
 1.3. [[Gastão Debreix|Gastão Debreix]]   
 1.3.1. [[Ralo Rato (1988)|Ralo Rato (1988)]]   
 1.3.2. [[Poesia (1991)|Poesia (1991)]]   
@@ -12,6 +11,7 @@
 1.3.5. [[Complexo Ver (2011)|Complexo Ver (2011)]]   
 
 ### 2. [[O Hardware|O Hardware]]   
+
 2.1. [[Marchetaria|Marchetaria]]   
 2.1.1. [[A Caixinha|A Caixinha]]   
 2.2. [[Circuito Principal|Circuito Principal]]   
@@ -28,4 +28,3 @@
 3.3.3. [[Enigma |Enigma ]]   
 3.3.4. [[Poesia Dado |Poesia Dado ]]   
 3.3.5. [[Complexo Ver |Complexo Ver ]]    
-3.4. [[GitHub|GitHub]]   
