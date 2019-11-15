@@ -12,14 +12,39 @@ volatile int encoder_2 = 0;
 bool escSerial_2 = false;
 int sw_2 = 5;
 unsigned short int sw_2_counter = 0;
+```
+Define as variáveis de cada um dos pinos dos dois encoders, como exposto na tabela a seguir, além de uma variável booleana iniciada em `false` e uma variável inteira para carregar a contagem dos push buttons de cada  encoder.   
 
+| Rotary Encoder | Arduino |
+| ------- | -------------- |
+| CLK 1 | pino 3 (INT1) |
+| DT 1 | pino 7 |
+| SW 1 | pino 6 |
+| CLK 2 | pino 2 (INT2) |
+| DT 2 | pino 4 |
+| SW 2 | pino 5 |
+
+```
 const int led_R = 10;
 const int led_G = 9;
 const int led_B = 11;
 ```
+Define os pinos do LED RGB conectados ao arduino, como na tabela a seguir:   
+
+| LED RGB | Arduino |
+| ------- | -------------- |
+| R | pino 10 |
+| G | pino 9 |
+| B | pino 11 |
+
 ```
 void setup()
 {
+  [...]
+}
+```
+A função `setup()` é executada uma única vez no início do código.
+```
   pinMode(clk_1, INPUT);
   pinMode(dt_1, INPUT);
   pinMode(sw_1, INPUT_PULLUP);
@@ -31,13 +56,18 @@ void setup()
   pinMode(led_R, OUTPUT);
   pinMode(led_G, OUTPUT);
   pinMode(led_B, OUTPUT);
-
+```
+Define como `INPUT` os pinos relacionados ao encoder, sendo o push button como `INPUT_PULLUP`, e os pinos relacionados ao LED RGB como `OUTPUT`.
+```
   Serial.begin(9600);
   while (!Serial);
-
+```
+Inicia a conexão com o monitor serial na velocidade de 9600 e mantém conectado enquanto houver possibilidade.
+```
   attachInterrupt(0, clk_1_int, FALLING);
   attachInterrupt(1, clk_2_int, FALLING);
-}
+```
+Relaciona as variáves `clk_1_int` e `clk_2_int` com os pinos de interrupção e define a mudança
 ```
 void loop()
 {
@@ -147,3 +177,4 @@ void clk_2_int (void)
   }
   escSerial_2 = true;
 }
+```
