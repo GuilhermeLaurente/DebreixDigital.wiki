@@ -20,7 +20,8 @@
 
 ### 3. [[O Software|O Software]]   
 
-3.2. [[IDE Arduino|IDE Arduino]]   
+3.2. [[Arduino|Arduino]]   
+3.2.1. Comunicação Serial   
 3.3. [[Processing|Processing]]   
 3.3.1. [[Ralo Rato |Ralo Rato ]]   
 3.3.2. [[Poesia |Poesia ]]   
