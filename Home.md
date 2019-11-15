@@ -1,5 +1,12 @@
 ## **Debreix Digital** - _Poesia visual e interatividade_
 
+Trabalho de Conclusão de Curso   
+Bacharelado em Design de Produto - FAAC - UNESP Bauru
+
+Guilherme Domingues Laurente
+
+Orientação: Prof. Dr. Dorival Campos Rossi
+
 ***
 
 
