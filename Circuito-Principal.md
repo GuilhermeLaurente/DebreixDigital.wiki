@@ -47,6 +47,8 @@ Logo nos primeiros testes de interação com imagens ficou claro a dificuldade d
 
 ### Circuito Final
 
+Com o objetivo de sanar os problemas citados no circuito anterior decidiu-se por voltar ao Arduino UNO R3 porém mantendo os rotary encoders, ao invés dos potenciômetros. Dessa forma pode-se garantir a precisão do sinal digital dos encoders, a eficiência no recebimento de sinais de entrada (INPUT) do Arduino e a velocidade de processamento de dados e renderização das imagens proporcionada pelo computador.
+ 
 ```
 Componentes:   
 - Arduino UNO   
