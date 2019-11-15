@@ -4,9 +4,20 @@ Quando jovem, Debreix veio a ser aluno do próprio pai no curso de marcenaria da
 
 Em 1985, Debreix começou a trabalhar como agente de segurança na penitenciária “Dr. Luiz Gonzaga de Oliveira” em Pirajuí com o objetivo de ter um salário fixo que pudesse financiar seus estudos.  No ano de 1989, com 27 anos, Gastão ingressou no curso de Educação Artística da Unesp de Bauru. Porém, mais do que apenas bancar as viagens noturnas de Pirajuí a Bauru para frequentar as aulas, o presídio permitiu que Gastão estivesse novamente em meio a uma oficina, dessa vez como responsável do setor de serigrafia. Assim aprendeu junto aos detentos a técnica que seria um de seus principais meios de expressão durante sua carreira artística.
 
+Segundo o artista, que admite ter preguiça de desenhar, a serigrafia fora uma revelação, um achado, pois permite o controle total sobre tiragem, tamanho, cores e principalmente sobre o substrato usado, sendo possível a impressão em vidro, metal, papel, tecido, madeira, entre outros... Além da versatilidade da técnica, Gastão conta acerca da liberdade de composição que ela lhe proporcionava, seus caligramas e poemas visuais que começara desenvolver na faculdade não se limitavam mais a datilografia e a Letra Set, ferramentas comuns na época. Dessa forma, Debreix passou a produzir e imprimir seus poemas e panfleta-los na universidade e em bares da cidade.
 
+Estes trabalhos chamaram a atenção de Omar Khouri e Paulo Miranda, poetas e editores da [NoMuque Edições](http://www.nomuque.net/), que convidaram Gastão para colaborar na 5ª edição da revista ARTÉRIA com dois de seus poemas: "Varal" e "Por do Sol", ambos de 1988. Daí em diante Debreix tornaria-se assíduo na publicação, colaborando com poemas em outras três edições (ARTÉRIA 6,7 e 10).
+
+Ao final da faculdade, já morando em Bauru, o artista já lecionava na UNESP e assim continuou passando pelo SESI e pelo curso de design do antigo IESB, conhecido hoje por UNIESP. Desde 2010 atua na Divisão de Ensino às Artes, da Secretaria de Cultura de Bauru ministrando aulas de serigrafia, marchetaria e pintura-contemporânea, além de promover cursos em sua oficina.
+
+> Do verbal ao não-verbal: um fazedor que transita entre os muitos códigos, um poeta, como se diria lá pelos idos de 70, intersemiótico.   
+> Omar Khouri sobre Gastão Debreix
+
+Gastão participou de diversas exposições e mostras, não somente no Brasil como também Estados Unidos, Hungria, Coréia do Sul e Alemanha, sendo que a última delas ocorreu de 14 de maio a 14 de junho na galeria virgilio em São Paulo, onde o artista pôde expor as diversas fases em seus mais de 30 anos de carreira artística.
 
 # Tramas
+
+Não foi apenas a serigrafia que Debreix aprendeu com os detentos da penitenciária de Pirajuí. O artesanato popular de domínio público chamado por Gastão de "trama" era confeccionados pelos internos como forma de distração resultando em pequenos objetos de decoração. Gastão explorou (e ainda explora) as infinitas possibilidades de uso e aplicação desta "técnica", de pequenos módulos a longos trançados, de jornais e revistas a latarias e embalagens pré-processadas da indústria alimentícia, de composições serigráficas em papel, telas, lonas, etc... a graffitis e stencils nas ruas da cidade.
 
 ![](https://www.gastaodebreix.com.br/wp-content/uploads/2014/02/trama_sesc.jpg)   
 ```
