@@ -4,6 +4,9 @@ float dado1, dado2;
 int contador = 0;
 Dados dados;
 ```
+
+Cria as variáveis que são utilizadas no decorrer do código, sendo as variáveis `um`, `dois`, `tres`, `quatro`, `cinco` e `seis` responsáveis por carregar imagens, as variáveis `dado1`, `dado2` e `contador` por carregar números inteiros e a variável `dados` refere-se a classe `Dados`.
+
 ```
   um = loadImage("1.jpg");
   dois = loadImage("2.jpg");
@@ -12,11 +15,15 @@ Dados dados;
   cinco = loadImage("5.jpg");
   seis = loadImage("6.jpg");
 ```
+
+Carrega as [[imagens|Imagens_Poesia Dado]] `.png` em suas respectivas variáveis para que possam ser manipuladas pelo código.
+
 ```
 if(encoder1 < 0){
   encoder1 = 0;
   }
-
+```
+```
     background(0);
 
     pushMatrix();
