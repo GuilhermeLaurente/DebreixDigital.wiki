@@ -13,6 +13,9 @@ boolean aa = false;
 
 PoesiaCardeal poesiacardeal;
 ```
+
+Cria as variáveis que são utilizadas no decorrer do código, sendo as variáveis `Poesia`, `pOesia`, `poEsia`, `poeSia`, `poesIa`, `poesiA`, `POESIA` e `cardeal` responsáveis por carregar imagens, as variáveis  `p`, `o`, `e`, `s`, `i`, `a` e `mov` por carregar números inteiros, a variáveis `pp`, `oo`, `ee`, `ss`, `ii` e `aa` por carregar uma informação binária iniciando em `false`, enquanto a variável `poesiacardeal` refere-se a classe `PoesiaCardeal`.
+
 ```
   Poesia = loadImage("pp.png");
   pOesia = loadImage("oo.png");
@@ -23,6 +26,9 @@ PoesiaCardeal poesiacardeal;
   POESIA = loadImage("pingo.png");
   cardeal = loadImage("poesia_cardeal_cardeal.png");
 ```
+
+Carrega as [[imagens|Imagens_Poesia]] .png em suas respectivas variáveis para que possam ser manipuladas pelo código.
+
 ```
 class PoesiaCardeal
 {
@@ -33,10 +39,15 @@ class PoesiaCardeal
 }
 ```
 
+Cria a classe `PoesiaCardeal` e a função `poesia_cardeal()`, responsáveis por agrupar os comandos da presente interação.
+
 ```
 poesiacardeal = new PoesiaCardeal();
 poesiacardeal.poesia_cardeal();
 ```
+
+Carrega a variável `poesiacardeal` com uma nova instância da classe `PoesiaCardeal` e a seguir chama a função `poesia_cardeal` através da variável `poesiacardeal`.
+
 ```
 translate(displayWidth/2, displayHeight/2);
 image(cardeal,0,0);
