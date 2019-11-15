@@ -58,3 +58,5 @@ Componentes:
 ```  
 
 <img src="https://raw.githubusercontent.com/GuilhermeLaurente/DebreixDigital/master/circuito_final.jpg" alt="drawing" width="800"/>
+
+![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/arduino_cabeamento.jpg)
