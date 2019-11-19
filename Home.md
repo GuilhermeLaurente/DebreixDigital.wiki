@@ -1,5 +1,7 @@
 ## **Debreix Digital** - _Poesia visual e interatividade_
 
+![](https://github.com/GuilhermeLaurente/DebreixDigital/blob/master/caixinha.jpg)
+
 Trabalho de Conclusão de Curso   
 Bacharelado em Design de Produto - FAAC - UNESP Bauru
 
